@@ -1,0 +1,37 @@
+export type DecimalInput = string | number;
+
+export type AdminProduct = {
+  item_number: string;
+  item_description: string;
+  inventory_qty: number | null;
+  stocking_unit: string | null;
+  selling_unit: string | null;
+  alt_selling_unit: string | null;
+  selling_price: DecimalInput;
+  alt_selling_price: DecimalInput | null;
+  alt_factor: DecimalInput | null;
+  tax_status: string | null;
+  desc_en: string | null;
+  desc_fr: string | null;
+  desc_zh: string | null;
+  category_num: string | null;
+  category_en: string | null;
+  category_fr: string | null;
+  category_zh: string | null;
+  main_en: string | null;
+  detail_en: string | null;
+  brand_en: string | null;
+  pkg_size_en: string | null;
+  main_fr: string | null;
+  detail_fr: string | null;
+  brand_fr: string | null;
+  pkg_size_fr: string | null;
+  main_zh: string | null;
+  detail_zh: string | null;
+  brand_zh: string | null;
+  pkg_size_zh: string | null;
+  photo_file: string | null;
+  thumb_url: string;
+  createdAt: string;
+  updatedAt: string;
+};

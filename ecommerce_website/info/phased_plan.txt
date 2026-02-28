@@ -1,0 +1,171 @@
+cool, here’s a pragmatic, ship-first phased plan. each phase has: goal → core work → routes/files → exit criteria. keep scope tight; don’t gold‑plate.
+
+phase 0 — scaffold & plumbing (1–3d)
+
+goal: repo runs, db/auth wired, ui kit in.
+core: create-next-app (app router) + tailwind/shadcn, prisma + postgres, next-auth (email/pw), rbac (buyer/admin), envs.
+routes/files:
+	•	app/(marketing)/page.tsx (placeholder)
+	•	app/(auth)/login/page.tsx + actions/auth.ts
+	•	lib/{db.ts,auth.ts,rbac.ts}
+	•	middleware.ts (protect /dashboard/**, /admin/**)
+exit: pnpm dev works; can sign in/out; session.user.role available in rsc; admin redirect guards work.
+
+	1.	project bootstrapped
+	•	goal: next.js (app router), ts, tailwind in a clean repo.
+	•	ac: dev server runs; lint/typecheck clean; repo has a one‑line start command.
+	2.	ui kit in place
+	•	goal: base ui components (e.g., button/input/dialog) via shadcn or mui.
+	•	ac: can render a styled button on a test page; no css yak.
+	3.	database decided + reachable
+	•	goal: sqlite for dev, postgres for prod (or just sqlite rn).
+	•	ac: connection ok; baseline schema applied; env vars documented.
+	4.	orm wired (prisma)
+	•	goal: prisma client generates; models for user, session, role exist.
+	•	ac: types available in editor; migrations (or push) succeed.
+	5.	auth configured (next‑auth)
+	•	goal: credentials login (email+pw) works; session strategy chosen (db or jwt).
+	•	ac: sign in/out works; session available in server components.
+	6.	rbac minimal
+	•	goal: roles ADMIN and BUYER carried on session.
+	•	ac: an admin account exists; non‑admins don’t pass admin checks.
+	7.	route protection (middleware)
+	•	goal: gate /dashboard/** and /admin/**.
+	•	ac: unauth → redirected to login; non‑admin hitting /admin → redirected to /dashboard.
+	8.	env + secrets hygiene
+	•	goal: nextauth_secret, db url, app url set; example env file checked in.
+	•	ac: missing envs fail fast; readme lists required vars.
+	9.	seed path for accounts
+	•	goal: reproducible way to create at least one admin user.
+	•	ac: seed is idempotent; after seed, admin can log in immediately.
+	10.	observability basics
+	•	goal: useful logs and sane error pages.
+	•	ac: errors show friendly ui; logs include request/user ids for protected routes.
+	11.	imports ergonomics
+	•	goal: path alias (e.g., @/…) so imports aren’t spaghetti.
+	•	ac: editor resolves aliases; codebase uses them consistently.
+	12.	access smoke pass
+	•	goal: verify the happy path manually.
+	•	ac: home → login → dashboard works; admin guard verified; refresh keeps session.
+	13.	repo hygiene + ci
+	•	goal: formatter + linter + typecheck on commit/ci.
+	•	ac: pr must pass format/lint/types/build; no red squiggles blocking flow.
+	14.	onboarding doc
+	•	goal: a short readme with run/seed/env steps.
+	•	ac: a fresh dev can go from clone → logged‑in dashboard in ≤30 min.
+
+phase 1 — catalog read path (2–5d)
+
+goal: buyers can browse products.
+core: product model + seed; list/search/paginate; product detail.
+routes/files:
+	•	prisma/schema.prisma → Product
+	•	app/dashboard/catalog/page.tsx (server component + filters)
+	•	app/dashboard/catalog/[sku]/page.tsx
+	•	lib/products.ts (list/get/search)
+	•	components/catalog/{product-card.tsx,price.tsx,stock-chip.tsx}
+exit: anonymously (or buyer) hits /dashboard/catalog, sees items; detail page renders; seo titles exist.
+
+phase 2 — cart & checkout (stripe) (3–7d)
+
+goal: convert to order; minimal happy path.
+core: server-side cart (db) or cookie + server recon; stripe checkout session; webhook finalizes order.
+routes/files:
+	•	prisma: Order, OrderItem, Cart, CartItem
+	•	app/dashboard/cart/page.tsx, app/dashboard/checkout/page.tsx
+	•	actions/{cart.ts,checkout.ts}
+	•	app/api/webhook/payments/route.ts (stripe)
+	•	lib/payments.ts (session + verify + idempotency)
+exit: add to cart → checkout → stripe test card → webhook creates Order{paid}; cart empties; email stub sent.
+
+phase 3 — orders & invoices & balance (3–7d)
+
+goal: buyers see history; balance computed.
+core: simple ledger (credits=orders, debits=payments); invoice pdf route.
+routes/files:
+	•	prisma: Invoice, LedgerEntry, Payment
+	•	app/dashboard/orders/page.tsx, /orders/[orderId]/page.tsx
+	•	app/dashboard/balance/page.tsx
+	•	app/dashboard/orders/[orderId]/invoice.pdf/route.ts (stream pdf)
+	•	lib/{orders.ts,invoices.ts} + components/orders/{order-row.tsx,order-status.tsx}
+exit: orders list/detail show correct totals; balance page = sum(ledger) and matches last order/payment.
+
+phase 4 — admin product crud + media (4–8d)
+
+goal: non-devs add/edit/delete products incl. images.
+core: forms (zod + rhf), s3/local uploads, gallery mgmt.
+routes/files:
+	•	app/admin/products/page.tsx, /products/new/page.tsx, /products/[productId]/page.tsx
+	•	app/admin/products/[productId]/images/page.tsx
+	•	app/api/upload/route.ts (multipart → s3/local)
+	•	actions/products.ts (create/update/delete)
+	•	components/admin/{product-form.tsx,media-grid.tsx} + components/ui/{file-dropzone.tsx,image-picker.tsx}
+	•	lib/media.ts (signed urls), lib/products.ts (upserts)
+exit: admin creates product w/ images; appears in catalog; can edit/delete; validations enforced.
+
+phase 5 — lightweight cms for marketing (2–5d)
+
+goal: edit homepage/about without deploy.
+core: page blocks json; draft/publish; isr revalidate.
+routes/files:
+	•	prisma: Page{slug,status,blocksJson}
+	•	public render: (marketing)/page.tsx, about/page.tsx render blocks (server)
+	•	admin: app/admin/pages/page.tsx, /pages/[slug]/page.tsx with page-blocks-editor.tsx
+	•	blocks: components/admin/blocks/{block-hero.tsx,block-feature-grid.tsx,block-richtext.tsx,block-cta.tsx}
+	•	publish: actions/pages.ts + app/api/revalidate/route.ts + lib/isr.ts
+exit: admin edits home/about, clicks publish, public page updates immediately (revalidatePath).
+
+phase 6 — payments list & manual credits (1–3d)
+
+goal: staff can log off-platform payments (wire/ach), buyers see them.
+core: payment record create → ledger debit; permissions.
+routes/files:
+	•	app/dashboard/payments/page.tsx
+	•	app/admin/settings/page.tsx (or admin/payments/new)
+	•	actions/payments.ts + lib/payments.ts (recordManualPayment)
+exit: admin records payment; balance drops; buyer sees entry in /payments.
+
+phase 7 — polish & hardening (ongoing, 3–7d)
+
+goal: make it feel real; reduce pager duty.
+core: error/loading states; rate limit; audit fields; emails; e2e smoke.
+routes/files:
+	•	app/global-error.tsx, segment error.tsx + loading.tsx
+	•	rate limiting on app/api/* (ip+user bucket)
+	•	prisma: createdAt/updatedAt/by on key tables
+	•	emails: order confirmation, invoice (resend/ses), lib/email.ts
+	•	tests: playwright: add-to-cart→checkout→order visible
+exit: core user flows never 500, happy path covered, logs usable.
+
+⸻
+
+strict priorities (if time-crunched)
+	1.	phase 0 → 1 (catalog)
+	2.	phase 2 (checkout)
+	3.	phase 3 (orders/balance)
+	4.	phase 4 (admin crud)
+	5.	phase 5 (cms)
+
+⸻
+
+time sanity (solo, smart dev)
+	•	mvp (phases 0–3): ~4–8 wks depending on experience.
+	•	add admin crud + cms (4–5): +1–3 wks.
+
+⸻
+
+cut-scope levers
+	•	single currency, single tax rate.
+	•	no contract/tier pricing (phase 2.5 later).
+	•	server cart only (simpler than hybrid).
+	•	uploads: local disk first, s3 later.
+	•	no versioning; keep last-updated + undo one-step max.
+
+⸻
+
+recurring checklist per phase
+	•	exit ui: pages exist, show real data, have empty/loading/error states.
+	•	exit data: prisma schema migrated, zod server-side validates, invariants hold.
+	•	exit ops: add envs to .env.example, logs show userId+orderId, basic rate limit on mutation routes.
+
+copy this plan into your repo’s issues, grind top-down. if you want, i’ll translate each phase into a github task list w/ acceptance criteria you can paste as issues.

@@ -1,0 +1,106 @@
+/* motion.css */
+:root {
+  --ease-smooth: cubic-bezier(0.2, 0, 0, 1);
+  --dur-fast: 160ms;
+  --dur-base: 200ms;
+  --dur-progress: 900ms;
+}
+
+/* 1) Add-to-cart */
+.card-press {
+  transition: transform var(--dur-fast) var(--ease-smooth);
+}
+.card-press.is-pressing { transform: scale(0.97); }
+
+.qty-ghost {
+  position: fixed;
+  pointer-events: none;
+  opacity: 0.6;
+  transform-origin: center;
+  animation: qty-fly var(--dur-base) var(--ease-smooth) forwards;
+}
+@keyframes qty-fly {
+  from { transform: translate3d(0,0,0) scale(1); opacity: 0.6; }
+  to   { transform: var(--ghost-translate) scale(0.9); opacity: 0; }
+}
+
+.inline-note {
+  opacity: 0;
+  transform: translateY(4px);
+  transition:
+    opacity 180ms var(--ease-smooth),
+    transform 180ms var(--ease-smooth);
+}
+.inline-note.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* 2) Checkout submission */
+.btn-shell {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+  overflow: hidden;
+  transition: background-color var(--dur-base) var(--ease-smooth);
+}
+.btn-shell[data-darkened="true"] { filter: brightness(0.95); }
+
+.btn-label {
+  transition: opacity 80ms var(--ease-smooth);
+}
+.btn-label.hidden { opacity: 0; }
+
+.btn-progress {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.btn-progress-bar {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  background: rgba(255,255,255,0.35);
+  transform-origin: left center;
+  transform: scaleX(0);
+  transition: transform var(--dur-progress) var(--ease-smooth);
+}
+
+/* 3) Post-order confirmation */
+.confirm-card {
+  opacity: 0;
+  transform: translateY(10px);
+  animation: card-in var(--dur-base) var(--ease-smooth) forwards;
+}
+@keyframes card-in {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.checkmark {
+  width: 28px;
+  height: 28px;
+}
+.checkmark path {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 38;
+  stroke-dashoffset: 38;
+  animation: draw-check 240ms var(--ease-smooth) forwards;
+}
+@keyframes draw-check { to { stroke-dashoffset: 0; } }
+
+/* Totals pulse */
+.total-animate {
+  animation: total-bump 220ms var(--ease-smooth);
+}
+@keyframes total-bump {
+  0% { opacity: 0.7; transform: translateY(4px); }
+  100% { opacity: 1; transform: translateY(0); }
+}

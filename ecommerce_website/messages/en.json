@@ -1,0 +1,1338 @@
+{
+  "home": {
+    "title": "Home",
+    "hero_h1": "Asian Food Wholesaler Supplying Restaurants and Food Businesses",
+    "hero_alt": "Food wholesale warehouse",
+    "hero_subhead": "Wholesale staples, specialty imports, and reliable delivery for busy kitchens.",
+    "trust_years": "Family-run since 1958",
+    "trust_area": "Greater Montreal delivery",
+    "trust_certified": "HACCP certified",
+    "service_languages": "Support in English, French, Mandarin, and Cantonese",
+    "cta_login": "Log in / reorder",
+    "cta_request_account": "Request wholesale account",
+    "cta_browse_catalog": "Browse catalog",
+    "how_title": "How wholesale ordering works",
+    "how_request_title": "Request an account",
+    "how_request_desc": "Share your business details and we'll review your application.",
+    "how_approval_title": "Get approved",
+    "how_approval_desc": "We verify your business and unlock wholesale pricing.",
+    "how_cutoff_title": "Order by cut-off",
+    "how_cutoff_desc": "Place orders before the daily cut-off for the next delivery.",
+    "quick_actions_title": "Quick actions",
+    "quick_action_catalog": "Browse wholesale catalog",
+    "quick_action_reorder": "Reorder past orders",
+    "quick_action_specials": "Weekly specials & price updates",
+    "quick_action_delivery": "Delivery schedule & cut-off times",
+    "blogs_title": "Blogs for foodservice buyers",
+    "blogs_subtitle": "Actionable guides and sourcing notes built for restaurant teams.",
+    "blogs_cta": "Read the blog",
+    "blogs_show_more": "See more blogs",
+    "proof_title": "Local partners we serve",
+    "proof_subtitle": "Restaurants rely on us to keep familiar staples stocked for service.",
+    "proof_card1_name": "Golden Lotus Catering",
+    "proof_card1_cuisine": "Cantonese dim sum kitchen",
+    "proof_card1_area": "Downtown Montreal",
+    "proof_card1_outcome": "Reliable staples for weekend brunch and banquet prep.",
+    "proof_card2_name": "Pacific Noodle Lab",
+    "proof_card2_cuisine": "Bao & noodle counter",
+    "proof_card2_area": "Plateau-Mont-Royal",
+    "proof_card2_outcome": "Sauces, noodles, and garnishes topped up before dinner service.",
+    "proof_card3_name": "Garden City Sushi Studio",
+    "proof_card3_cuisine": "Omakase sushi counter",
+    "proof_card3_area": "West Island",
+    "proof_card3_outcome": "Chilled seafood and rice kept ready for daily service.",
+    "our_brands": "Our brands & partners",
+    "brands_show_more": "See more brands",
+    "brands_show_less": "Show fewer brands",
+    "carousel_prev": "Previous brands",
+    "carousel_next": "Next brands",
+    "categories_title": "Shop by category",
+    "categories_shop_all": "Shop all categories",
+    "cat_frozen_dim_sum": "Frozen dim sum",
+    "cat_noodles_wrappers": "Noodles & Wrappers",
+    "cat_sauces_pastes": "Sauces & Pastes",
+    "cat_meats_seafood": "Meats & Seafood",
+    "cat_dry_goods": "Dry goods",
+    "why_title": "Why choose us",
+    "why_inventory_title": "Consistent inventory",
+    "why_inventory_desc": "Core SKUs always in stock — no surprises when you need to reorder.",
+    "why_pricing_title": "Competitive bulk pricing",
+    "why_pricing_desc": "Volume discounts and transparent pricing for registered wholesale accounts.",
+    "why_tailored_title": "SKUs tailored to Asian restaurants",
+    "why_tailored_desc": "Products selected specifically for Chinese, Japanese, Korean, and Vietnamese kitchens.",
+    "why_delivery_title": "Predictable local delivery",
+    "why_delivery_desc": "Scheduled routes, clear delivery windows, and on-time service to the Greater Montreal area.",
+    "why_support_title": "Multilingual support",
+    "why_support_desc": "Order assistance available in English, French, Mandarin, and Cantonese.",
+    "wholesale_notice_title": "Wholesale access required",
+    "wholesale_notice_desc1": "Pricing and checkout are available only to approved wholesale accounts. New customers must complete an account request and receive approval before placing orders.",
+    "wholesale_notice_desc2": "We serve restaurants, caterers, grocery stores, and food service businesses. Retail consumers: please visit our partner retail locations.",
+    "wholesale_notice_brief": "Approved accounts see pricing and can order online.",
+    "logistics_title": "Logistics & service area",
+    "logistics_delivery_title": "Delivery information",
+    "logistics_schedule_label": "Delivery schedule",
+    "logistics_schedule_value": "Varies by area",
+    "logistics_cutoff_label": "Order cutoff",
+    "logistics_cutoff_value": "Confirmed after account approval",
+    "logistics_minimum_label": "Minimums",
+    "logistics_minimum_value": "Available on request",
+    "logistics_area_title": "Service area",
+    "logistics_area_desc": "We deliver to restaurants and food businesses across the Greater Montreal area; contact us to confirm availability.",
+    "contact_title": "Contact us",
+    "contact_phone_label": "Phone",
+    "contact_phone_value": "+1 (555) 010-0000",
+    "contact_messaging_label": "Messaging",
+    "contact_messaging_value": "WhatsApp & WeChat available — ask for details",
+    "contact_hours_label": "Business hours",
+    "contact_hours_value": "Mon–Fri 9:00 AM–5:00 PM (Warehouse pickup 8:00 AM–4:00 PM)",
+    "contact_form_cta": "Send us a message",
+    "contact_delivery_details": "Contact for delivery details",
+    "contact_urgent_line": "For urgent order issues, call during business hours."
+  },
+  "brands": {
+    "title": "Brands"
+  },
+  "blogs": {
+    "title": "Blogs",
+    "subtitle": "Guides, sourcing notes, and operational tips from our team.",
+    "empty": "No blogs published yet.",
+    "about_title": "About Kar Wah",
+    "about_body": "Family-run in Montreal since 1958, Kar Wah is an Asian food wholesaler specializing in import and distribution for restaurants—pantry staples, frozen goods, and takeout packaging delivered across Greater Montreal. Explore our catalog or contact us to open a wholesale account."
+  },
+  "catalog": {
+    "title": "Catalog",
+    "page_title": "Shop Wholesale",
+    "search": {
+      "placeholder": "Search products…",
+      "aria_label": "Search products",
+      "submit": "Search"
+    },
+    "search_products": "Search Products",
+    "deals": "Deals",
+  "filters": {
+    "category": "Category",
+    "brand": "Brand",
+    "all_categories": "All categories",
+    "all_brands": "All brands",
+    "apply_filters": "Apply filters",
+    "clear_filters": "Clear filters",
+    "apply": "Apply",
+    "close": "Close",
+    "clear_all": "Clear all",
+    "filter_and_sort": "Filter & Sort",
+    "chip_category": "Category: {value}",
+    "chip_brand": "Brand: {value}"
+  },
+  "sort": {
+    "label": "Sort",
+    "default": "Recommended (Available First)",
+    "az": "A – Z",
+    "za": "Z – A"
+  },
+    "empty_state": {
+      "title": "No products found for \"{query}\"",
+      "title_generic": "No products found",
+      "suggestion_spelling": "Check spelling",
+      "suggestion_filters": "Clear filters",
+      "help_headline": "Can’t find what you’re looking for?",
+      "help_body": "If you regularly order this item, let us know and we’ll see if we can source it or suggest an alternative.",
+      "help_cta": "Request this product"
+    },
+    "request_product": {
+      "title": "Request a product",
+      "product_name_label": "Product name",
+      "quantity_label": "Quantity / format",
+      "quantity_placeholder": "e.g., 10 kg, 24 × 500 g, 2 cases",
+      "urgency_label": "Urgency",
+      "urgency_exploring": "Just exploring",
+      "urgency_soon": "Needed soon",
+      "urgency_recurring": "Recurring order",
+      "notes_label": "Notes",
+      "notes_placeholder": "Any details that might help (brand, origin, packaging, etc.)",
+      "helper_line": "Add details if you have them — it helps us respond faster.",
+      "submit": "Send request",
+      "cancel": "Cancel",
+      "success": "Thanks — we’ve sent this to our team. We’ll reach out if there’s a good option.",
+      "error": "Something went wrong. Please try again."
+    },
+    "quick_view": {
+      "login_to_view_price": "Log in to view price",
+      "price": "Price",
+      "details": "Details",
+      "package_size": "Package size",
+      "selling_unit": "Selling unit",
+      "stocking_unit": "Stocking unit",
+      "alt_unit": "Alt unit",
+      "description": "Description",
+      "at_a_glance": "At a glance",
+      "detail_hint": "Fresh details, sourcing notes, or serving ideas can live here.",
+      "in_stock": "In stock",
+      "out_of_stock": "Out of stock",
+      "stock_unknown": "Stock varies",
+      "add": "Add",
+      "adding": "Adding…",
+      "add_success": "Added to cart",
+      "add_error": "Could not add to cart",
+      "login_to_add_to_cart": "Log in to add to cart",
+      "invalid_quantity": "Please enter a valid quantity",
+      "close": "Close",
+      "back": "Back",
+      "save": "Save",
+      "saved": "Saved",
+      "login_to_save": "Log in to save this product",
+      "save_error": "Unable to update saved products. Please try again.",
+      "sale_badge": "Sale",
+      "sale_price_badge": "SALE PRICE",
+      "was_price": "Was"
+    }
+  },
+  "login": {
+    "login": "Log in",
+    "account_request": "Request an account",
+    "register": "Register",
+    "login_subtitle": "Log in to place wholesale orders",
+    "login_helper": "Already have an account?",
+    "email": "Email",
+    "name": "Name",
+    "note": "Message",
+    "company": "Company",
+    "password": "Password",
+    "confirm_password": "Confirm password",
+    "cancel": "Cancel",
+    "blurb": "Crafted for foodservice partners — secure access to wholesale pricing & streamlined reorders",
+    "toast_success": "Request submitted! Check your email.",
+    "toast_error": "Something went wrong.",
+    "password_toggle": "Toggle password visibility",
+    "forgot_password": "Forgot password?",
+    "forgot_password_title": "Reset your password",
+    "forgot_password_description": "Enter your email address and we'll send you a link to reset your password.",
+    "forgot_password_email_required": "Please enter your email address.",
+    "forgot_password_success": "Reset link sent! Check your email.",
+    "forgot_password_error": "Something went wrong. Please try again.",
+    "send_reset_link": "Send reset link"
+  },
+  "dashboard": {
+    "title": "Dashboard"
+  },
+  "footer": {
+    "footer_desc": "© {year}",
+    "footer_established": "Est. 1958 · Montreal",
+    "footer_links": "Sitemap",
+    "home": "Home",
+    "products": "Products",
+    "blogs": "Blogs",
+    "contact": "Contact",
+    "our_story": "Our story",
+    "footer_contact": "Contact us",
+    "company_name": "Kar Wah Trading Co. Ltd.",
+    "address": "123 Example Street, Example City, ST 00000",
+    "email": "contact@example.com",
+    "phone": "+1 (555) 010-0000"
+  },
+  "topbar": {
+    "login": "Log in",
+    "profile": "Profile",
+    "language": "Language",
+    "cart": "Cart",
+    "search": {
+      "placeholder": "Search products"
+    },
+    "languages": {
+      "en": "English",
+      "fr": "Français",
+      "zh": "中文"
+    }
+  },
+  "cart": {
+    "title": "Your cart",
+    "items": "Items",
+    "empty": "Your cart is empty.",
+    "qty": "Qty",
+    "per_unit": "per unit",
+    "error": "Could not load your cart. Please try again.",
+    "invalid_quantity": "Invalid quantity",
+    "fix_quantities": "Please fix invalid quantities before checkout",
+    "promo": {
+      "label": "Promo code",
+      "placeholder": "Enter code",
+      "apply": "Apply",
+      "applied": "Applied: {code}",
+      "invalid": "Enter a promo code to apply.",
+      "auto_removed": "Promotion code was automatically removed as it no longer applies to your cart."
+    },
+    "available_promos": {
+      "title": "{count, plural, =1 {# available promotion} other {# available promotions}}",
+      "save": "Save {amount}",
+      "apply": "Apply",
+      "fixed_price": "Special pricing",
+      "min_not_met": "Add {amount} more to unlock"
+    },
+    "summary": {
+      "title": "Order summary",
+      "subtotal": "Subtotal",
+      "tax": "Tax",
+      "discount": "Discount",
+      "total": "Estimated total",
+      "note": "Subject to change due to pricing discounts and pricing changes."
+    },
+    "checkout": "Checkout",
+    "login_required": "Please log in as a buyer to view your cart.",
+    "go_to_login": "Log in"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "error": "Could not process checkout. Please try again.",
+    "loading": "Loading checkout…",
+    "missing_contact": "Name and phone are required.",
+    "login_required": "Please log in as a buyer to checkout.",
+    "login_required_note": "You must be signed in to place an order.",
+    "go_to_login": "Log in",
+    "empty": {
+      "title": "Your cart is empty",
+      "subtitle": "Add items to your cart to proceed to checkout.",
+      "back_to_cart": "Back to cart"
+    },
+    "contact": {
+      "title": "Contact & billing",
+      "name": "Full name",
+      "email": "Email (optional)",
+      "phone": "Phone",
+      "billing_address": "Billing address (optional)",
+      "notes": "Notes (optional)",
+      "unknown": "Not provided"
+    },
+    "place_order": "Place order",
+    "cod_note": "Payment on delivery. A team member will confirm timing and invoice details.",
+    "summary": {
+      "title": "Order summary",
+      "qty_price": "{qty} × {price}",
+      "subtotal": "Subtotal",
+      "discount": "Discount",
+      "tax": "Tax",
+      "total": "Estimated total",
+      "note": "Subject to change due to pricing discounts and pricing changes."
+    },
+    "availability": {
+      "itemUnavailable": "This item is no longer available.",
+      "itemLimited": "Only {count} left in stock.",
+      "cartUnavailable": "One or more items are no longer available. Please update your cart before proceeding.",
+      "cartLimited": "Some items have less stock than your quantities. Please update your cart."
+    },
+    "confirmation": {
+      "title": "Order confirmation",
+      "card": {
+        "title": "Order received",
+        "next_step": "We are preparing your order. We will share delivery timing and invoice details next.",
+        "received_label": "Order received"
+      },
+      "loading": "Loading order…",
+      "error": "Could not load your order. Please try again.",
+      "missing_order": "Order ID is missing.",
+      "back_to_cart": "Back to cart",
+      "contact": {
+        "title": "Contact & billing",
+        "unknown": "Not provided"
+      },
+      "summary": "Summary",
+      "qty_price": "{qty} × {price}",
+      "subtotal": "Subtotal",
+      "discount": "Discount",
+      "tax": "Tax",
+      "total": "Total",
+      "download_invoice": "Download invoice",
+      "download_summary": "Download order summary"
+    }
+  },
+  "contact": {
+    "overline": "Contact us",
+    "title": "Contact",
+    "header": "Let's get your order moving",
+    "subtitle": "Wholesale inquiries, product sourcing, account setup, or support — drop us a line and our team will respond ASAP.",
+    "form": {
+      "card": {
+        "title": "Send a message",
+        "subheader": "We reply within 1 business day"
+      },
+      "labels": {
+        "fullName": "Full name",
+        "company": "Company",
+        "email": "Email",
+        "phone": "Phone",
+        "subject": "Subject",
+        "message": "Message"
+      },
+      "defaultSubject": "General inquiry",
+      "checkbox": "This is about placing or tracking an order",
+      "captcha": "CAPTCHA verification (hCaptcha or reCAPTCHA)",
+      "buttons": {
+        "send": "Send message",
+        "sending": "Sending…",
+        "clear": "Clear"
+      }
+    },
+    "snackbar": {
+      "success": "Message sent — we'll get back to you shortly.",
+      "error": "Submission failed"
+    },
+    "company": {
+      "cardTitle": "Company info",
+      "email": "contact@example.com",
+      "phone": "+1 (555) 010-0000",
+      "address": "123 Example Street, Example City, ST 00000",
+      "hours": "Mon–Fri 9:00 AM–5:00 PM (Warehouse pickup 8:00 AM–4:00 PM)"
+    },
+    "wechat": {
+      "title": "Scan to add us on WeChat",
+      "name": "WeChat",
+      "viewQR": "View QR"
+    },
+    "map": {
+      "title": "Find us",
+      "subheader": "Map & loading bay",
+      "note": "Loading dock entrance on back alley; ring bell for pickup. Pallet jack & forklift on site."
+    },
+    "faq": {
+      "title": "Quick answers",
+      "subtitle": "Delivery windows, minimums, and credit terms — see our FAQ.",
+      "cta": "View FAQ"
+    },
+    "social": {
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "x": "X"
+    }
+  },
+  "promotions": {
+    "title": "Promotions",
+    "description": "Current promotions and special offers",
+    "loading": "Loading promotions…",
+    "error": "Failed to load promotions",
+    "no_active": "No Active Promotions",
+    "no_active_desc": "Check back soon for new deals and special offers!",
+    "browse_products": "Browse Products",
+    "hero": {
+      "title": "Special Offers & Promotions",
+      "subtitle": "Save more with our exclusive deals",
+      "badge": "{count} active promotions"
+    },
+    "order_wide": {
+      "title": "Order-Wide Promotions",
+      "subtitle": "Apply these codes to your entire order at checkout"
+    },
+    "product_specific": {
+      "title": "Product-Specific Deals",
+      "subtitle": "Special discounts on featured products"
+    },
+    "promo_code": "Promo Code",
+    "off": "OFF",
+    "fixed_price": "Fixed price",
+    "expires": "Expires",
+    "min_order": "Min. order",
+    "max_discount": "Max. discount",
+    "first_order_only": "First order only",
+    "redemptions_remaining": "{remaining} of {total} redemptions remaining",
+    "shop_now": "Shop Now",
+    "restrictions": "Restrictions",
+    "eligible_products": "Eligible Products",
+    "footer_note": "All promotions are subject to availability and terms. Promo codes cannot be combined unless otherwise specified. Contact us if you have questions about a specific promotion.",
+    "sale_badge": "Sale",
+    "promo_badge": "PROMO",
+    "sale_price_badge": "SALE PRICE",
+    "sale_compact_badge": "Sale",
+    "was_price": "Was"
+  },
+  "logout": {
+    "title": "Logout"
+  },
+  "errors": {
+    "required": "Required",
+    "invalid_email": "Invalid email",
+    "invalid_phone": "Invalid phone",
+    "invalid_credentials": "Invalid credentials",
+    "email_in_use": "Email already in use",
+    "internal": "Internal server error",
+    "select_existing_customer": "Select an existing customer first",
+    "new_customer_name_required": "New customer name is required",
+    "approve_failed": "Failed to approve request",
+    "reject_failed": "Failed to reject request",
+    "invalid_token": "Invalid token",
+    "passwords_do_not_match": "Passwords do not match",
+    "unauthorized": "Unauthorized",
+    "address_invalid": "Invalid address format",
+    "general": "Something went wrong",
+    "cart_not_found": "Cart not found.",
+    "cart_empty": "Your cart is empty.",
+    "cart_expired": "Your cart has expired. Please rebuild and try again.",
+    "not_found": "Not found.",
+    "promo": {
+      "invalid_code": "Invalid promo code.",
+      "inactive": "This promo is not active.",
+      "not_started": "This promo is not yet active.",
+      "expired": "This promo has expired.",
+      "not_eligible": "You are not eligible for this promo.",
+      "minimum_not_met": "Order does not meet the minimum for this promo.",
+      "max_per_customer_reached": "Promo limit reached for your account.",
+      "max_redeemed": "Promo has reached its redemption limit.",
+      "first_order_only": "Promo is limited to first orders only.",
+      "no_matching_products": "Promo does not apply to items in your cart.",
+      "confirmation_required": "Type the promo code to confirm deletion.",
+      "fixed_price_requires_products": "Fixed-price promos must target specific products.",
+      "fixed_price_missing": "Fixed-price promos require a price for each product.",
+      "duplicate_code": "A promotion with this code already exists. Please choose a different code.",
+      "duplicate_entry": "This entry already exists in the database.",
+      "invalid_product": "One or more product item numbers do not exist. Please verify all product numbers.",
+      "not_found": "Promotion not found or has been deleted.",
+      "invalid_data": "Invalid data provided. Please check all fields and try again.",
+      "code_required": "Promo code is required.",
+      "code_too_short": "Promo code must be at least 3 characters long.",
+      "value_required": "Value is required and must be greater than 0.",
+      "percent_too_high": "Percentage cannot exceed 100%."
+    }
+  },
+  "admin": {
+    "title": "Dashboard",
+    "mobile_title": "Admin dashboard",
+    "sidebar": {
+      "title": "Wholesale admin",
+      "search": "Search…"
+    },
+    "nav": {
+      "dashboard": "Dashboard",
+      "orders": "Orders",
+      "carts": "Carts",
+      "invoices": "Invoices & payments",
+      "customers": "Customers",
+      "products": "Products",
+      "inventory_health": "Inventory health",
+      "files": "Files (uploads)",
+      "account_requests": "Account requests",
+      "invite_admin": "Invite admin",
+      "account": "Account",
+      "settings": "Settings",
+      "promotions": "Promotions",
+      "blogs": "Blogs",
+      "content": "Content Editor",
+      "analytics": "Analytics / GA4 (later)",
+      "badge_new": "new"
+    },
+    "placeholders": {
+      "coming_soon": "Coming soon"
+    },
+    "orders": {
+      "title": "Orders",
+      "actions": {
+        "create": "Create order",
+        "refresh": "Refresh"
+      },
+      "stats": {
+        "open": "Open orders",
+        "shipping_today": "Shipping today",
+        "awaiting_payment": "Awaiting payment",
+        "drafts": "Drafts"
+      },
+      "table": {
+        "heading": "Recent orders",
+        "order": "Order",
+        "customer": "Customer",
+        "total": "Total",
+        "status": "Status",
+        "eta": "ETA"
+      },
+      "status": {
+        "fulfilling": "Fulfilling",
+        "packed": "Packed",
+        "invoiced": "Invoiced",
+        "delayed": "Delayed",
+        "draft": "Draft"
+      }
+    },
+    "invoices": {
+      "title": "Invoices & payments",
+      "actions": {
+        "issue": "Issue invoice",
+        "refresh": "Refresh"
+      },
+      "stats": {
+        "outstanding": "Outstanding",
+        "overdue": "Overdue",
+        "paid_this_week": "Paid this week",
+        "next_payout": "Next payout"
+      },
+      "table": {
+        "heading": "Recent invoices",
+        "invoice": "Invoice",
+        "customer": "Customer",
+        "amount": "Amount",
+        "status": "Status",
+        "due": "Due"
+      },
+      "status": {
+        "due": "Due",
+        "overdue": "Overdue",
+        "paid": "Paid",
+        "partial": "Partial"
+      }
+    },
+    "customers": {
+      "title": "Customers",
+      "actions": {
+        "add_customer": "Add customer"
+      },
+      "stats": {
+        "active": "Active customers",
+        "new_this_month": "New this month",
+        "credit_on_hold": "Credit on hold",
+        "avg_order": "Avg order"
+      },
+      "table": {
+        "heading": "Top accounts",
+        "customer": "Customer",
+        "last_order": "Last order",
+        "spend_30d": "30d spend",
+        "status": "Status"
+      },
+      "status": {
+        "active": "Active",
+        "on_hold": "On hold",
+        "pending": "Pending"
+      }
+    },
+    "products": {
+      "title": "Product Management",
+      "subtitle": "View, edit, add, and delete products from your catalog",
+      "search_placeholder": "Search products…",
+      "add_product": "Add Product",
+      "edit_product": "Edit Product",
+      "delete_product": "Delete Product",
+      "save_changes": "Save Changes",
+      "create_product": "Create Product",
+      "cancel": "Cancel",
+      "confirm": "Confirm",
+      "loading": "Loading products…",
+      "no_products": "No products found",
+      "showing": "Showing {from} to {to} of {total} products",
+      "previous": "Previous",
+      "next": "Next",
+      "table": {
+        "item_number": "Item Number",
+        "description": "Description",
+        "category": "Category",
+        "brand": "Brand",
+        "price": "Price",
+        "inventory": "Inventory",
+        "actions": "Actions"
+      },
+      "form": {
+        "basic_info": "Basic Information",
+        "inventory_units": "Inventory & Units",
+        "pricing": "Pricing",
+        "descriptions": "Descriptions",
+        "category": "Category",
+        "marketing_en": "Marketing (English)",
+        "marketing_fr": "Marketing (French)",
+        "marketing_zh": "Marketing (Chinese)",
+        "images": "Images",
+        "item_number": "Item Number",
+        "item_number_readonly": "Item Number (read-only)",
+        "item_description": "Item Description",
+        "inventory_qty": "Inventory Quantity",
+        "stocking_unit": "Stocking Unit",
+        "selling_unit": "Selling Unit",
+        "alt_selling_unit": "Alt Selling Unit",
+        "selling_price": "Selling Price",
+        "alt_selling_price": "Alt Selling Price",
+        "alt_factor": "Alt Factor",
+        "desc_en": "Description (EN)",
+        "desc_fr": "Description (FR)",
+        "desc_zh": "Description (ZH)",
+        "category_num": "Category Number",
+        "category_en": "Category (EN)",
+        "category_fr": "Category (FR)",
+        "category_zh": "Category (ZH)",
+        "main_en": "Main (EN)",
+        "detail_en": "Detail (EN)",
+        "brand_en": "Brand (EN)",
+        "pkg_size_en": "Package Size (EN)",
+        "main_fr": "Main (FR)",
+        "detail_fr": "Detail (FR)",
+        "brand_fr": "Brand (FR)",
+        "pkg_size_fr": "Package Size (FR)",
+        "main_zh": "Main (ZH)",
+        "detail_zh": "Detail (ZH)",
+        "brand_zh": "Brand (ZH)",
+        "pkg_size_zh": "Package Size (ZH)",
+        "photo_file": "Photo File",
+        "thumb_url": "Thumbnail URL",
+        "required_fields": "All fields marked with * are required.",
+        "auto_managed": "createdAt and updatedAt are managed automatically."
+      },
+      "dialog": {
+        "edit_title": "Edit Product",
+        "edit_description": "Update product information. createdAt and updatedAt are managed automatically.",
+        "add_title": "Add New Product",
+        "add_description": "Create a new product. All fields marked with * are required.",
+        "delete_title": "Confirm Delete",
+        "delete_description": "Are you sure you want to delete product {itemNumber}? This action cannot be undone.",
+        "password_title": "Verify Password",
+        "password_description": "Please enter your password to confirm this action.",
+        "password_label": "Password",
+        "processing": "Processing…"
+      },
+      "messages": {
+        "created": "Product created successfully",
+        "updated": "Product updated successfully",
+        "deleted": "Product deleted successfully",
+        "fetch_error": "Failed to fetch products",
+        "create_error": "Failed to create product",
+        "update_error": "Failed to update product",
+        "delete_error": "Failed to delete product",
+        "password_required": "Password is required",
+        "invalid_password": "Invalid password"
+      }
+    },
+    "settings": {
+      "title": "Settings",
+      "branding_title": "Branding",
+      "branding_desc": "Logo, primary color, and contact info for PDFs",
+      "invoicing_title": "Invoice defaults",
+      "invoicing_desc": "Net terms, PO requirements, footer notes",
+      "notifications_title": "Notifications",
+      "notifications_desc": "Email alerts for orders and low stock",
+      "save": "Save changes",
+      "unsaved": "These settings are not wired yet — placeholders only."
+    },
+    "promotions": {
+      "title": "Promotions",
+      "subtitle": "Create, edit, or end promo codes. Saves to the database.",
+      "implemented": "Implemented: create new promos, edit fields (type/value, windows, gating), and terminate (sets inactive and ends now).",
+      "placeholder": "Not yet: redemption analytics, bulk import, audience builders.",
+      "create_card": "Create promotion",
+      "existing_card": "Active & past promotions",
+      "code": "Promo code",
+      "type": "Type",
+      "type_percent": "Percent off",
+      "type_fixed": "Fixed amount off",
+      "type_fixed_price": "Fixed price",
+      "value": "Value",
+      "value_hint_percent": "Percent off (0-100) when type is percent",
+      "value_hint_fixed": "Cents off when type is fixed",
+      "value_hint_fixed_price": "Ignored for fixed price; set per-product prices below",
+      "min_subtotal": "Min subtotal (cents)",
+      "max_discount": "Max discount (cents)",
+      "starts_at": "Starts at",
+      "ends_at": "Ends at",
+      "first_order_only": "New customers only (first order)",
+      "max_redemptions": "Max redemptions (all customers)",
+      "max_per_customer": "Max per customer (set 1 for one-time use)",
+      "allowed_customer": "Restrict to customer ID",
+      "allowed_price_group": "Restrict to price group code",
+      "product_ids": "Product item_numbers (comma or newline)",
+      "product_ids_hint": "Leave blank for order-level promo. For fixed price, use item_number:price (e.g., 12345:45.99).",
+      "notes": "Display notes",
+      "notes_placeholder": "e.g., Special holiday promotion - valid on all beverages",
+      "notes_hint": "This will be shown to customers on the promotions page",
+      "is_active": "Active",
+      "save": "Save changes",
+      "create": "Create promo",
+      "terminate": "Terminate now",
+      "delete": "Delete promotion",
+      "delete_confirm_label": "Type the promo code to confirm delete",
+      "delete_confirm_hint": "This will delete {code} and its product targets.",
+      "status_active": "Active",
+      "status_inactive": "Inactive",
+      "note_inactive": "Terminating will set inactive and end the promo immediately.",
+      "empty": "No promotions yet."
+    },
+    "blogs": {
+      "title": "Blogs",
+      "subtitle": "Create and manage long-form guides and knowledge articles.",
+      "list_title": "All blogs",
+      "create": "New blog",
+      "edit": "Edit",
+      "save": "Save changes",
+      "save_draft": "Save draft",
+      "publish": "Publish",
+      "archive_toggle": "Archive this blog",
+      "view_public": "View public page",
+      "slug": "Slug",
+      "updated": "Updated",
+      "published": "Published",
+      "empty": "No blogs yet.",
+      "edit_title": "Edit blog",
+      "edit_subtitle": "Update content, translations, and related products.",
+      "delete_title": "Delete blog",
+      "delete_confirm_label": "Type the slug to confirm deletion",
+      "delete_confirm_hint": "Confirm by typing {slug}",
+      "delete": "Delete blog",
+      "status": {
+        "draft": "Draft",
+        "published": "Published",
+        "archived": "Archived",
+        "awaiting_publication": "Awaiting publication"
+      },
+      "draft_saved": "Draft saved successfully",
+      "keywords_hint": "eg : wholesaler, restaurant supplier, Asian ingredients ",
+      "keywords_label": "Keywords (comma separated)",
+      "meta_description_hint": "150-160 characters recommended. Shown in search results.",
+      "meta_description_label": "Meta description ({lang})",
+      "published_success": "Blog published successfully",
+      "required_fields_notice": "Required for publication: all titles and body sections in all languages",
+      "seo_section": "SEO and discoverability"
+    },
+    "home": {
+      "kpis": {
+        "orders_queue_title": "Orders in queue",
+        "orders_queue_note": "{pending} pending · {confirmed} confirmed",
+        "account_requests_title": "Pending account requests",
+        "account_requests_note": "{count} new today",
+        "active_promos_title": "Active promotions",
+        "active_promos_note": "{count} ending this week",
+        "sales_title": "Sales last 7 days",
+        "sales_note": "Orders total, CAD"
+      },
+      "pipeline_title": "Order pipeline",
+      "pipeline_note": "Status counts from the order workflow",
+      "pipeline": {
+        "pending_label": "Pending",
+        "pending_value": "12",
+        "confirmed_label": "Confirmed",
+        "confirmed_value": "12",
+        "fulfilled_label": "Fulfilled",
+        "fulfilled_value": "38",
+        "canceled_label": "Canceled",
+        "canceled_value": "3"
+      },
+      "catalog_title": "Catalog health",
+      "catalog_note": "Inventory and merchandising signals",
+      "catalog": {
+        "low_stock_label": "Low stock SKUs",
+        "low_stock_value": "18",
+        "missing_images_label": "Products missing images",
+        "missing_images_value": "42",
+        "inventory_unknown_label": "Inventory not tracked",
+        "inventory_unknown_value": "96",
+        "override_prices_label": "Customer override prices",
+        "override_prices_value": "14"
+      },
+      "content_title": "Content & merchandising",
+      "content_note": "Blogs, promos, and featured lists",
+      "content": {
+        "blogs_draft_label": "Draft blogs",
+        "blogs_draft_value": "4",
+        "blogs_scheduled_label": "Awaiting publication",
+        "blogs_scheduled_value": "2",
+        "blogs_published_label": "Published blogs",
+        "blogs_published_value": "9",
+        "merch_lists_label": "Active merch lists",
+        "merch_lists_value": "3"
+      },
+      "quick_links_title": "Quick links",
+      "quick_links": {
+        "create_order": "Create order",
+        "new_customer": "New customer",
+        "add_product": "Add product",
+        "upload_files": "Upload photos/xlsx",
+        "review_requests": "Review requests",
+        "settings": "PDF header/footer"
+      },
+      "recent_activity_title": "Recent activity",
+      "recent_activity_placeholder": "Placeholder data — connect to a live activity log.",
+      "recent_activity_labels": {
+        "payment": "payment",
+        "order": "order",
+        "low_stock": "low stock",
+        "account": "account"
+      },
+      "recent_activity": {
+        "payment": "etransfer $1,240 from eastside ramen applied to inv #1138",
+        "order": "new order from café marée (6 items)",
+        "low_stock": "gala apples (18kg) flagged at 8 remaining",
+        "account": "tiger noodle inc. requested access"
+      }
+    },
+    "accountRequests": {
+      "title": "Account requests",
+      "success": "Request approved and activation email sent",
+      "empty": "No pending requests.",
+      "note_label": "Note: {note}",
+      "requested_at": "Requested {datetime}",
+      "create_new_customer": "Create new customer",
+      "existing_customer": "Existing customer",
+      "new_customer_name": "New customer name",
+      "kw_customer_id": "Kar Wah customer ID",
+      "address": "Address",
+      "percent_discount": "Percent discount",
+      "absolute_off_cents": "Absolute off (cents)",
+      "credit_limit": "Credit limit (cents)",
+      "net_days": "Net days credit",
+      "submit": "Submit & send email",
+      "approve": "Approve",
+      "cancel": "Cancel",
+      "reject": "Reject",
+      "unnamed_customer": "Unnamed customer",
+      "errors": {
+        "select_existing": "Select an existing customer first",
+        "new_customer_required": "New customer name is required",
+        "approve_failed": "Failed to approve request",
+        "reject_failed": "Failed to reject request",
+        "not_found": "Account request not found",
+        "already_processed": "Request already processed",
+        "user_exists": "User already exists for that email"
+      }
+    },
+    "files": {
+      "title": "File uploads",
+      "description": "Upload Excel product sheets, customer data, and product photos for bulk import",
+      "excel_upload_title": "Product Excel sheet",
+      "excel_upload_description": "Upload an Excel file (.xlsx or .xls) whose header row matches the import columns.",
+      "excel_upload_instructions_button": "Show formatting instructions",
+      "excel_upload_instructions_hide": "Hide formatting instructions",
+      "download_previous_excel": "Download previous Excel sheet",
+      "excel_upload_instructions_details": "Required headers: item_number and item_description; optional ones include inventory_qty, stocking_unit, selling_unit, alt_selling_unit, selling_price, alt_selling_price, alt_factor, desc_en, desc_fr, desc_zh, category_num, category_en, category_fr, category_zh, main_en, detail_en, brand_en, pkg_size_en, main_fr, detail_fr, brand_fr, pkg_size_fr, main_zh, detail_zh, brand_zh, pkg_size_zh, photo_file, and tax_status (0 or 1). Enter numbers without formatting (decimals as strings) and leave cells empty to keep existing values.",
+      "customer_excel_upload_title": "Customer Data Upload",
+      "customer_excel_upload_description": "Upload customer information from Excel (.xlsx or .xls) to create or update customer records.",
+      "customer_excel_instructions_button": "Show accepted columns",
+      "customer_excel_instructions_details": "Required: Customer Number. Optional: Active?, Control Account, Terms Code, Customer Name 1, Customer Name 2, Street 1, City, State, Country, Zip/Postal Code, Telephone, Fax, Contact, Contact email, Salesperson, Report Group, Territory. Active? accepts: true/false, yes/no, y/n, t/f, 1/0 (case insensitive).",
+      "select_customer_excel": "Select Customer Excel",
+      "photos_upload_title": "Product photos",
+      "photos_upload_description": "Upload individual photos, a folder, or a ZIP archive with product images",
+      "photos_upload_hint": "Accepted filename format: [item_number].jpg or .png. Invalid files are skipped.",
+      "thumbs_upload_warning": "Files inside the thumbs folder are ignored. Upload the original product photos instead.",
+      "select_excel": "Select Excel file",
+      "select_photos": "Select photos",
+      "select_folder": "Select folder",
+      "select_zip": "Select ZIP file",
+      "selected_files": "Selected files",
+      "excel_file": "Product Excel",
+      "customer_excel_file": "Customer Excel",
+      "photo_file": "Photo",
+      "zip_file": "ZIP Archive",
+      "upload_files": "Upload files",
+      "uploading": "Uploading…",
+      "upload_progress_label": "Uploading: {percent}%",
+      "database_progress_label": "Database progress: {percent}%",
+      "database_progress_error": "Database processing failed",
+      "processing_files": "Processing files…",
+      "no_files_selected": "No files selected",
+      "upload_failed": "Upload failed. Please try again.",
+      "wechat_upload_title": "WeChat QR code",
+      "wechat_upload_description": "Upload the official QR image so the contact page serves it from the CDN.",
+      "wechat_upload_hint": "PNG, JPG, or WEBP files under 5 MB are accepted.",
+      "select_wechat_qr": "Select WeChat QR",
+      "wechat_file": "WeChat QR",
+      "wechat_saved_label": "WeChat QR saved as {name}",
+      "wechat_view_link": "View on CDN"
+    }
+  },
+  "client": {
+    "sidebar": {
+      "title": "Client portal",
+      "search": "Search catalog…",
+      "footer": "© {year} Kar Wah Trading"
+    },
+    "mobile_title": "Client dashboard",
+    "nav": {
+      "dashboard": "Dashboard",
+      "shop": "Shop",
+      "orders": "My orders",
+      "invoices": "Invoices & payments",
+      "deliveries": "Deliveries",
+      "saved": "Saved",
+      "files": "Purchase orders",
+      "account": "Account",
+      "contact": "Contact",
+      "lists": "Saved"
+    },
+    "placeholders": {
+      "coming_soon": "Coming soon"
+    },
+    "saved": {
+      "title": "Saved products",
+      "empty": "You haven't saved any products yet.",
+      "empty_subtitle": "Use the catalog to bookmark items you'd like to revisit later.",
+      "add_all": "Add all to cart",
+      "add_to_cart": "Add to cart",
+      "select_options": "Select options",
+      "added": "Added",
+      "add_error": "Could not add to cart.",
+      "remove": "Remove",
+      "add_all_success": "All saved products were added to your cart.",
+      "add_all_error": "Could not add saved products to your cart.",
+      "remove_error": "Could not remove the saved product. Please try again."
+    },
+    "header": {
+      "title": "Welcome back",
+      "subtitle": "Quick snapshot of your account",
+      "start_order": "Start order",
+      "view_balance": "View balance"
+    },
+    "home": {
+      "cards": {
+        "balance_title": "Account balance",
+        "balance_value": "$3,210",
+        "balance_due": "due Nov 7",
+        "pay_now": "Pay now",
+        "view_invoices": "View invoices",
+        "next_delivery": "Next delivery",
+        "next_delivery_window": "Fri • 9–12am",
+        "order_label": "Order #A1034",
+        "items_label": "5 items",
+        "spend_title": "Last 7d spend"
+      },
+      "quick_actions_title": "Quick actions",
+      "quick_actions": {
+        "browse_catalog": "Browse catalog",
+        "order_saved_list": "Order from saved list",
+        "track_orders": "Track orders",
+        "pay_invoice": "Pay invoice",
+        "upload_files": "Upload PO / photos",
+        "contact_support": "Contact us"
+      },
+      "recent_activity_title": "Recent activity",
+      "recent_activity_labels": {
+        "delivered": "delivered",
+        "invoice": "invoice",
+        "payment": "payment",
+        "list": "list"
+      },
+      "recent_activity": {
+        "delivered": "Order #A1028 delivered • 8:43am",
+        "invoice": "Invoice #INV-1142 issued • $640.80",
+        "payment": "Etransfer received • $1,200",
+        "list": "Updated “brunch staples” (12 items)"
+      },
+      "sections": {
+        "open_orders_title": "Open orders",
+        "open_orders_action": "View all orders",
+        "invoices_due_title": "Invoices due",
+        "invoices_due_action": "View invoices",
+        "reorder_title": "Top reorders",
+        "reorder_action": "Add all to cart"
+      },
+      "labels": {
+        "eta": "ETA",
+        "items": "items",
+        "total": "Total",
+        "due": "Due",
+        "net_terms": "Net {days}",
+        "last_ordered": "Last ordered {date}",
+        "typical": "Typical {quantity}",
+        "sku": "SKU",
+        "order": "Order #{id}",
+        "invoice": "Invoice #{id}"
+      },
+      "status": {
+        "picking": "Picking & packing",
+        "confirmed": "Confirmed",
+        "out_for_delivery": "Out for delivery",
+        "due_soon": "Due soon",
+        "overdue": "Overdue"
+      },
+      "actions": {
+        "add_to_cart": "Add to cart"
+      }
+    },
+    "purchaseOrders": {
+      "title": "Purchase orders",
+      "subtitle": "Draft a purchase order to share with our team.",
+      "item_number": "Item number",
+      "description": "Description",
+      "unit_size": "Unit size",
+      "estimated_unit_price": "Estimated unit price",
+      "quantity": "Quantity",
+      "row_price": "Row price",
+      "add_item": "Add item",
+      "estimated_total": "Estimated total",
+      "estimated_note": "Subject to change due to pricing discounts and pricing changes.",
+      "actions": {
+        "add_checkout": "Add to cart & checkout",
+        "replace_checkout": "Replace cart & checkout",
+        "empty": "Add at least one valid item before checking out.",
+        "incomplete": "Complete each row with a valid product and quantity before checking out.",
+        "error": "We could not process your purchase order right now."
+      }
+    }
+  },
+  "client_nav": {
+    "dashboard": "Dashboard",
+    "shop": "Shop",
+    "orders": "My orders",
+    "saved": "Saved",
+    "files": "Purchase orders",
+    "account": "Account",
+    "contact": "Contact"
+  },
+  "activate": {
+    "title": "Activate your account",
+    "subtitle": "Set a password to finish activating your account.",
+    "password": "Password",
+    "confirm": "Confirm password",
+    "submit": "Activate",
+    "requirements_title": "Password requirements",
+    "requirements": {
+      "length": "{min}-{max} characters",
+      "letter": "At least 1 letter",
+      "number": "At least 1 number",
+      "ascii": "Only standard English characters (letters, numbers, symbols)"
+    },
+    "errors": {
+      "invalid_or_expired": "Invalid or expired token",
+      "password_required": "Password is required",
+      "password_requirements": "Password must be 8-32 characters, contain a letter and a number, and use only standard English characters (letters, numbers, symbols)",
+      "password_mismatch": "Passwords do not match",
+      "link_expired": "Link expired or already used",
+      "invalid_token": "Invalid token"
+    }
+  },
+  "reset_password": {
+    "title": "Reset your password",
+    "subtitle": "Enter a new password for your account.",
+    "password": "New password",
+    "confirm": "Confirm password",
+    "submit": "Reset password",
+    "submitting": "Resetting…",
+    "requirements_title": "Password requirements",
+    "requirements": {
+      "length": "{min}-{max} characters",
+      "letter": "At least 1 letter",
+      "number": "At least 1 number",
+      "ascii": "Only standard English characters (letters, numbers, symbols)"
+    },
+    "toggle_password": "Toggle password visibility",
+    "remember_password": "Remember your password?",
+    "back_to_login": "Back to login",
+    "invalid_link": "This reset link is invalid or has expired.",
+    "errors": {
+      "invalid_or_expired": "Invalid or expired reset link",
+      "password_required": "Password is required",
+      "password_mismatch": "Passwords do not match",
+      "link_expired": "Reset link expired or already used",
+      "invalid_token": "Invalid reset token"
+    }
+  },
+  "account": {
+    "title": "Account Settings",
+    "details_title": "Account Details",
+    "name_label": "Name",
+    "email_label": "Email",
+    "customer_label": "Customer",
+    "no_customer": "No customer assigned",
+    "price_group_label": "Price Group",
+    "credit_limit_label": "Credit Limit",
+    "net_terms_label": "Net Terms",
+    "net_terms_value": "Net {days}",
+    "address_label": "Address",
+    "change_email_title": "Change Email",
+    "new_email_label": "New email address",
+    "confirm_password_label": "Current password",
+    "confirm_password_helper": "Enter your password to confirm",
+    "change_email_button": "Update Email",
+    "change_password_title": "Change Password",
+    "current_password_label": "Current password",
+    "new_password_label": "New password",
+    "confirm_new_password_label": "Confirm new password",
+    "change_password_button": "Update Password",
+    "password_requirements_title": "Password requirements",
+    "password_requirements": {
+      "length": "{min}-{max} characters",
+      "letter": "At least 1 letter",
+      "number": "At least 1 number",
+      "ascii": "Only standard English characters (letters, numbers, symbols)"
+    },
+    "email_changed": "Email updated successfully!",
+    "password_changed": "Password updated successfully!",
+    "errors": {
+      "required": "This field is required",
+      "unauthorized": "Unauthorized access",
+      "invalid_password": "Invalid password",
+      "invalid_current_password": "Current password is incorrect",
+      "email_in_use": "This email is already in use",
+      "password_requirements": "Password must be 8-32 characters, contain a letter and a number, and use only standard English characters (letters, numbers, symbols)",
+      "password_mismatch": "Passwords do not match"
+    }
+  },
+  "our_story": {
+    "title": "Our story",
+    "p1": "We are a family-run Chinese food wholesaler based in Montreal, serving local restaurants since 1958.",
+    "p2": "The business was founded by our grandfather, who began supplying Chinese restaurants at a time when ingredients were difficult to source and relationships mattered more than scale. Beyond the business itself, he was an active member of the Chinese community in Montreal, working closely with restaurant owners, families, and local organizations.",
+    "p3": "Over the decades, the company has remained family-operated, adapting to changes in the industry while keeping the same focus: consistency, reliability, and long-term relationships with the restaurants we serve.",
+    "p4": "Today, we continue to supply Chinese and Asian restaurants across the region, supporting both long-established kitchens and newer operators with dependable wholesale access and straightforward service.",
+    "p5": "Our approach has always been simple: do the basics well, communicate clearly, and earn trust over time."
+  },
+  "common": {
+    "loading": "Loading…",
+    "client_area": "Client Area",
+    "my_account": "My Account",
+    "search": "Search",
+    "orders": "Orders",
+    "invoices": "Invoices",
+    "purchase_orders": "Purchase Orders",
+    "cart": "Cart",
+    "saved": "Saved Items",
+    "account_details": "Account Details",
+    "account": "Account"
+  },
+  "orders": {
+    "title": "My Orders",
+    "page_title": "Orders",
+    "tabs": {
+      "all": "All Orders",
+      "all_short": "All",
+      "pending": "Pending",
+      "pending_short": "Pending",
+      "confirmed": "Confirmed",
+      "confirmed_short": "Confirmed",
+      "fulfilled": "Fulfilled",
+      "fulfilled_short": "Fulfilled",
+      "canceled": "Canceled",
+      "canceled_short": "Canceled"
+    },
+    "mobile": {
+      "details": "Details"
+    },
+    "table": {
+      "order_id": "Order ID",
+      "date": "Date",
+      "status": "Status",
+      "total": "Total",
+      "items": "Items",
+      "actions": "Actions"
+    },
+    "actions": {
+      "reorder": "Reorder"
+    },
+    "item_count": "{count} items",
+    "details": {
+      "title": "Order Details",
+      "contact": "Contact",
+      "notes": "Notes",
+      "items": "Items",
+      "product": "Product",
+      "sku": "SKU",
+      "qty": "Qty",
+      "unit_price": "Unit Price",
+      "total": "Total",
+      "subtotal": "Subtotal",
+      "discount": "Discount",
+      "tax": "Tax",
+      "total_amount": "Total"
+    },
+    "empty": {
+      "title": "No orders found",
+      "subtitle": "You haven't placed any orders yet.",
+      "subtitle_filter": "No {status} orders found.",
+      "action": "Browse Catalog"
+    },
+    "guest_empty": {
+      "title": "Orders",
+      "subtitle": "Log in to view past orders and reorder.",
+      "login": "Log in",
+      "request_account": "Request Account"
+    },
+    "status": {
+      "PENDING": "Pending",
+      "CONFIRMED": "Confirmed",
+      "FULFILLED": "Fulfilled",
+      "CANCELED": "Canceled"
+    },
+    "loading": "Loading orders…",
+    "error": "Failed to load orders"
+  },
+  "invoices": {
+    "title": "Invoices & Payments",
+    "tabs": {
+      "all": "All Invoices",
+      "unpaid": "Unpaid",
+      "overdue": "Overdue",
+      "paid": "Paid"
+    },
+    "summary": {
+      "total_balance": "Total Balance",
+      "overdue_balance": "Overdue Balance",
+      "unpaid_count": "Unpaid Invoices",
+      "overdue_count": "Overdue Invoices"
+    },
+    "table": {
+      "invoice_number": "Invoice #",
+      "invoice_date": "Invoice Date",
+      "due_date": "Due Date",
+      "status": "Status",
+      "total": "Total",
+      "amount_due": "Amount Due",
+      "actions": "Actions"
+    },
+    "details": {
+      "title": "Invoice Details",
+      "invoice_date": "Invoice Date",
+      "due_date": "Due Date",
+      "contact": "Contact",
+      "billing_address": "Billing Address",
+      "line_items": "Line Items",
+      "product": "Product",
+      "sku": "SKU",
+      "qty": "Qty",
+      "unit_price": "Unit Price",
+      "total": "Total",
+      "subtotal": "Subtotal",
+      "discount": "Discount",
+      "tax": "Tax",
+      "total_amount": "Total",
+      "amount_paid": "Amount Paid",
+      "amount_due": "Amount Due"
+    },
+    "actions": {
+      "view": "View",
+      "close": "Close",
+      "download_pdf": "Download PDF"
+    },
+    "status": {
+      "PAID": "Paid",
+      "UNPAID": "Unpaid",
+      "OVERDUE": "Overdue"
+    },
+    "payment_method": "Payment Method",
+    "empty": {
+      "title": "No invoices found",
+      "subtitle": "You don't have any invoices yet.",
+      "subtitle_filter": "No {status} invoices found."
+    },
+    "loading": "Loading invoices…",
+    "error": "Failed to load invoices"
+  },
+  "mobile_nav": {
+    "home": "Home",
+    "catalog": "Shop",
+    "list": "Saved",
+    "orders": "Orders",
+    "account": "Account"
+  },
+  "account_hub": {
+    "title_guest": "Account",
+    "title_logged_in": "Account",
+    "welcome_back": "Welcome back, {name}",
+    "login": "Log in",
+    "login_desc": "Access your account and orders",
+    "request_account": "Request Account",
+    "request_account_desc": "Apply for wholesale access",
+    "section_account": "Account",
+    "purchase_orders": "My Orders",
+    "purchase_orders_upload": "Purchase Order",
+    "account_details": "Account Details",
+    "logout": "Log Out",
+    "section_content": "Content",
+    "deals": "Deals",
+    "blogs": "Blogs",
+    "section_utilities": "Utilities",
+    "language": "Language",
+    "support": "Support",
+    "our_story": "Our Story"
+  },
+  "saved_list": {
+    "guest_empty": {
+      "title": "Saved Products",
+      "subtitle": "Log in to view and manage your saved products. Start building your list of favorite items.",
+      "login": "Log in",
+      "request_account": "Request Account"
+    }
+  }
+}

@@ -1,0 +1,105 @@
+b2b-shop/
+  app/
+    layout.tsx
+    (marketing)/
+      page.tsx                         // homepage
+      about/page.tsx
+      contact/page.tsx
+    (auth)/
+      layout.tsx
+      login/page.tsx
+    dashboard/
+      layout.tsx
+      page.tsx
+      catalog/
+        page.tsx                       // product list for buyers
+        [sku]/page.tsx                 // product detail
+      orders/
+        page.tsx
+        [orderId]/page.tsx
+      balance/page.tsx
+      cart/page.tsx
+      checkout/page.tsx
+    admin/
+      layout.tsx                       // admin chrome (sidebar/topbar)
+      page.tsx                         // admin home
+      products/
+        page.tsx                       // table w/ search, filters
+        new/page.tsx                   // create product (form)
+        [productId]/
+          page.tsx                     // edit product (form + media)
+          images/
+            page.tsx                   // manage gallery (drag-drop)
+      pages/
+        page.tsx                       // list editable pages (home, about, contact)
+        [slug]/
+          page.tsx                     // wysiwyg blocks editor + preview
+      media/
+        page.tsx                       // asset library (uploads)
+      settings/
+        page.tsx                       // org, tax, shipping, payment keys
+    api/
+      upload/route.ts                  // POST multipart → s3/local
+      revalidate/route.ts              // POST revalidate path(s) (for isr)
+    middleware.ts                      // auth gate (rbac), /admin protection
+  actions/                              // server actions (mutations)
+    products.ts                         // createProduct, updateProduct, deleteProduct, bulkUpsert
+    pages.ts                            // upsertPageBlocks, publishPage, revertDraft
+    media.ts                            // startUpload, attachAsset, deleteAsset
+    auth.ts
+  components/
+    ui/
+      button.tsx
+      input.tsx
+      textarea.tsx
+      select.tsx
+      switch.tsx
+      table.tsx
+      modal.tsx
+      form.tsx                          // zod + react-hook-form helpers
+      toolbar.tsx                       // editor toolbar
+      file-dropzone.tsx
+      image-picker.tsx
+      pagination.tsx
+    layout/
+      topbar.tsx
+      sidebar.tsx
+      admin-sidebar.tsx
+    catalog/
+      product-card.tsx
+      price.tsx
+      stock-chip.tsx
+    admin/
+      product-form.tsx                  // used by admin/products/new + [id]
+      product-table.tsx
+      page-blocks-editor.tsx            // block-level editor (hero, grid, cta, markdown)
+      blocks/
+        block-hero.tsx
+        block-feature-grid.tsx
+        block-richtext.tsx
+        block-cta.tsx
+      media-grid.tsx
+  lib/
+    db.ts                               // prisma client
+    products.ts                         // db queries (getProduct, list, search)
+    pages.ts                            // draft/published page queries
+    media.ts                            // s3/local adapter, signed urls
+    auth.ts                             // session + rbac helpers
+    validate.ts                         // zod schemas (product, page blocks)
+    rbac.ts                             // roles: admin, staff, buyer
+    isr.ts                              // helpers to call revalidate
+    config.ts                           // env-driven switches (s3 bucket, etc.)
+  prisma/
+    schema.prisma
+    migrations/
+  styles/
+    globals.css
+    admin.css                           // optional
+  public/
+    favicon.ico
+    logo.svg
+  next.config.ts
+  package.json
+  tsconfig.json
+  .env.local
+  .env.example

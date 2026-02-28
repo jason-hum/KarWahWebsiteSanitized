@@ -1,0 +1,717 @@
+// -------------------- prisma boilerplate --------------------
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+// -------------------- enums --------------------
+
+enum Role {
+  ADMIN
+  BUYER
+  GUEST
+}
+
+enum OrderStatus {
+  PENDING
+  CONFIRMED
+  FULFILLED
+  CANCELED
+}
+
+enum RequestStatus {
+  PENDING
+  APPROVED
+  REJECTED
+}
+
+enum CartStatus {
+  ACTIVE // editable, not expired
+  ABANDONED // ttl hit or explicit drop
+  CONVERTED // checked out -> order created
+}
+
+enum MerchItemKind {
+  PRODUCT
+}
+
+enum PromoType {
+  PERCENT_OFF
+  FIXED_OFF
+  FIXED_PRICE
+}
+
+enum BlogStatus {
+  DRAFT
+  AWAITING_PUBLICATION
+  PUBLISHED
+  ARCHIVED
+}
+
+// -------------------- auth / users --------------------
+
+model User {
+  id              String  @id @default(cuid())
+  email           String  @unique
+  passwordHash    String?
+  name            String  @default("Guest")
+  role            Role    @default(GUEST)
+  isEmailVerified Boolean @default(false)
+
+  customerId String?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // relations
+  sessions             Session[]
+  customer             Customer?             @relation(fields: [customerId], references: [id])
+  resetTokens          PasswordResetToken[]
+  requests             AccountRequest[]      @relation("RequestedBy")
+  processed            AccountRequest[]      @relation("ProcessedBy")
+  carts                Cart[]
+  orders               Order[] // added (was missing)
+  activationTokens     ActivationToken[]
+  favorites            Favorite[]
+  i18nOverrides        I18nOverride[]
+  homeTrustChipConfigs HomeTrustChipConfig[]
+  siteAssetConfigs     SiteAssetConfig[]
+  adminInvitesCreated  AdminInvite[]
+}
+
+model ActivationToken {
+  id     String @id @default(cuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id])
+
+  tokenHash String // hash(randomToken)
+  expiresAt DateTime
+  usedAt    DateTime?
+  createdAt DateTime  @default(now())
+
+  @@index([userId])
+}
+
+model AdminInvite {
+  id              String   @id @default(cuid())
+  email           String
+  name            String
+  role            Role     @default(ADMIN)
+  tokenHash       String   @unique
+  expiresAt       DateTime
+  usedAt          DateTime?
+  createdByUserId String
+  createdByUser   User     @relation(fields: [createdByUserId], references: [id])
+  createdAt       DateTime @default(now())
+  ipCreated       String?
+  uaCreated       String?
+  ipUsed          String?
+  uaUsed          String?
+
+  @@index([email])
+  @@index([createdByUserId])
+  @@index([expiresAt])
+}
+
+model Session {
+  id        String   @id @default(uuid()) // opaque token we put in cookie
+  userId    String
+  user      User     @relation(fields: [userId], references: [id])
+  expiresAt DateTime
+
+  @@index([userId])
+}
+
+model PasswordResetToken {
+  id     String @id @default(cuid())
+  userId String
+  user   User   @relation(fields: [userId], references: [id])
+
+  token     String    @unique // one-time random
+  expiresAt DateTime
+  usedAt    DateTime?
+
+  createdAt DateTime @default(now())
+
+  @@index([userId, expiresAt])
+}
+
+// -------------------- customers / pricing --------------------
+
+model PriceGroup {
+  // named policy assignable to many customers
+  code          String @id // e.g., "regular", "disc_2", "disc_3"
+  name          String
+  percent_bp    Int? // -200 = -2.00% (basis points; 1bp = 0.01%)
+  abs_off_cents Int? // 100 = $1.00 off
+  priority      Int    @default(0) // reserved for future rule stacking
+
+  customers Customer[] // added (backref)
+}
+
+model Customer {
+  id             String @id @default(cuid())
+  kw_customer_id Int?   @unique
+  users          User[]
+
+  // Legacy fields (kept for backward compatibility)
+  name    String?
+  address String?
+
+  // Excel import fields
+  isActive       Boolean @default(true)
+  controlAccount String?
+  termsCode      String?
+  name1          String?
+  name2          String?
+  street1        String?
+  city           String?
+  state          String?
+  country        String?
+  zipPostalCode  String?
+  telephone      String?
+  fax            String?
+  contactName    String?
+  contactEmail   String?
+  salesperson    String?
+  reportGroup    String?
+  territory      String?
+
+  // link to price group (added)
+  priceGroupCode String?
+  priceGroup     PriceGroup? @relation(fields: [priceGroupCode], references: [code], onDelete: SetNull)
+
+  // optional extra tweaks layered after group
+  percent_bp         Int?
+  absolute_off_cents Int?
+
+  // phase 2: credit terms
+  creditLimitCents Int?
+  netDays          Int?
+
+  // relations
+  orders         Order[]
+  overridePrices OverridePrice[]
+  carts          Cart[]
+
+  createdAt DateTime @default(now())
+
+  @@index([priceGroupCode])
+  @@index([kw_customer_id])
+}
+
+model OverridePrice {
+  // per-customer per-product hard override; wins over group/customer tweaks
+  customerId String
+  productId  String
+
+  customer Customer @relation(fields: [customerId], references: [id])
+  product  Product  @relation(fields: [productId], references: [item_number])
+
+  set_price_cents Int
+  valid_from      DateTime?
+  valid_to        DateTime?
+  note            String?
+
+  createdAt DateTime @default(now())
+
+  @@id([customerId, productId]) // composite pk for trivial csv upserts
+  @@index([productId])
+}
+
+// -------------------- catalog --------------------
+
+model Brand {
+  id      String @id @default(cuid())
+  code    String @unique // optional stable key for csvs
+  name_en String
+  name_fr String
+  name_zh String
+
+  createdAt DateTime @default(now())
+
+  @@index([name_en])
+}
+
+model Product {
+  // identifiers
+  item_number      String @id @db.VarChar(64)
+  item_description String @db.Text
+
+  // inventory and units
+  inventory_qty    Int?
+  stocking_unit    String?
+  selling_unit     String?
+  alt_selling_unit String?
+
+  // pricing (source-of-truth in your import; app should convert to cents for cart/order)
+  selling_price     Decimal  @db.Decimal(16, 4)
+  alt_selling_price Decimal? @db.Decimal(16, 4)
+  alt_factor        Decimal? @db.Decimal(16, 4)
+  tax_status        String?  @db.VarChar(32)
+
+  // descriptions
+  desc_en String?
+  desc_fr String?
+  desc_zh String?
+
+  // category metadata
+  category_num String? @db.VarChar(64)
+  category_en  String?
+  category_fr  String?
+  category_zh  String?
+
+  // marketing content
+  main_en     String?
+  detail_en   String?
+  brand_en    String?
+  pkg_size_en String?
+  main_fr     String?
+  detail_fr   String?
+  brand_fr    String?
+  pkg_size_fr String?
+  main_zh     String?
+  detail_zh   String?
+  brand_zh    String?
+  pkg_size_zh String?
+
+  photo_file String?
+  thumb_url  String  @default("/thumbs/no_image_found.webp")
+
+  // relations
+  overridePrices           OverridePrice[]
+  orderItems               OrderItem[]
+  cartItems                CartItem[]
+  merchItems               MerchItem[] // added
+  promoProducts            PromoProduct[]
+  blogProducts             BlogProduct[]
+  images                   ProductImage[]
+  favoritedBy              Favorite[]
+  inventoryHealthSnapshots InventoryHealthSnapshot[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([category_num])
+  @@index([item_number])
+  @@index([inventory_qty])
+  @@index([category_en])
+  @@index([brand_en])
+  @@index([category_en, brand_en])
+  @@index([inventory_qty, category_en])
+}
+
+model Favorite {
+  userId    String
+  productId String @db.VarChar(64)
+
+  user    User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  product Product @relation(fields: [productId], references: [item_number], onDelete: Cascade)
+
+  createdAt DateTime @default(now())
+
+  @@id([userId, productId])
+  @@index([productId])
+}
+
+// -------------------- product images (supabase storage) --------------------
+
+model ProductImage {
+  id        String  @id @default(cuid())
+  productId String  @db.VarChar(64)
+  product   Product @relation(fields: [productId], references: [item_number], onDelete: Cascade)
+
+  storageBucket String // e.g. "karwah-assets"
+  storageKey    String // e.g. "products/{item_number}/1.jpg"
+  publicUrl     String @db.Text
+
+  mimeType  String? // e.g. "image/jpeg"
+  width     Int?
+  height    Int?
+  alt       String?
+  sortOrder Int     @default(0)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([storageBucket, storageKey])
+  @@unique([productId, sortOrder])
+  @@index([productId])
+}
+
+// -------------------- merch / featured curation --------------------
+
+model MerchList {
+  id       String  @id @default(cuid())
+  key      String  @unique // e.g. "home_featured"
+  title    String?
+  isActive Boolean @default(true)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  items MerchItem[]
+}
+
+model MerchItem {
+  id          String        @id @default(cuid())
+  merchListId String
+  kind        MerchItemKind @default(PRODUCT)
+
+  productId String
+  product   Product @relation(fields: [productId], references: [item_number], onDelete: Cascade)
+
+  rank     Int
+  startsAt DateTime?
+  endsAt   DateTime?
+
+  badgeText String?
+
+  merchList MerchList @relation(fields: [merchListId], references: [id], onDelete: Cascade)
+
+  @@unique([merchListId, productId])
+  @@index([merchListId, rank])
+  @@index([startsAt, endsAt])
+}
+
+// -------------------- promos (simple order-level) --------------------
+
+model Promo {
+  id         String    @id @default(cuid())
+  code       String    @unique
+  type       PromoType
+  value      Int // percent (0-100) or cents off (fixed price stored per product)
+  customerId String?
+
+  startsAt DateTime?
+  endsAt   DateTime?
+  isActive Boolean   @default(true)
+
+  // ---- gates (option a) ----
+  minSubtotalCents          Int?
+  maxDiscountCents          Int?
+  allowedCustomerId         String?
+  allowedPriceGroupCode     String?
+  firstOrderOnly            Boolean @default(false)
+  maxRedemptions            Int?
+  maxRedemptionsPerCustomer Int?
+
+  // ---- admin notes for display ----
+  notes String? @db.Text
+
+  createdAt DateTime @default(now())
+
+  redemptions PromoRedemption[]
+  products    PromoProduct[]
+}
+
+model PromoRedemption {
+  id            String   @id @default(cuid())
+  promoId       String
+  orderId       String   @unique
+  discountCents Int
+  createdAt     DateTime @default(now())
+
+  promo Promo @relation(fields: [promoId], references: [id], onDelete: Restrict)
+  order Order @relation(fields: [orderId], references: [id], onDelete: Cascade)
+
+  @@index([promoId])
+}
+
+model PromoProduct {
+  promoId         String
+  productId       String
+  fixedPriceCents Int? // fixed price per item when promo.type = FIXED_PRICE
+
+  promo   Promo   @relation(fields: [promoId], references: [id], onDelete: Cascade)
+  product Product @relation(fields: [productId], references: [item_number], onDelete: Cascade)
+
+  @@id([promoId, productId])
+  @@index([productId])
+}
+
+// -------------------- blogs (knowledge base) --------------------
+
+model Blog {
+  id     String     @id @default(cuid())
+  slug   String     @unique
+  status BlogStatus @default(DRAFT)
+
+  titleEn String?
+  titleFr String?
+  titleZh String?
+
+  bodyEnHtml String? @db.Text
+  bodyFrHtml String? @db.Text
+  bodyZhHtml String? @db.Text
+
+  excerptEn String? @db.Text
+  excerptFr String? @db.Text
+  excerptZh String? @db.Text
+
+  // SEO metadata
+  metaDescriptionEn String? @db.Text
+  metaDescriptionFr String? @db.Text
+  metaDescriptionZh String? @db.Text
+  keywords          String? @db.Text
+
+  coverImageKey String?
+
+  publishedAt DateTime?
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  blogProducts   BlogProduct[]
+  blogCategories BlogCategory[]
+
+  @@index([status, publishedAt])
+  @@index([createdAt])
+}
+
+model BlogProduct {
+  blogId    String
+  productId String
+
+  blog    Blog    @relation(fields: [blogId], references: [id], onDelete: Cascade)
+  product Product @relation(fields: [productId], references: [item_number], onDelete: Cascade)
+
+  @@id([blogId, productId])
+  @@index([productId])
+}
+
+model BlogCategory {
+  blogId     String
+  categoryEn String
+
+  blog Blog @relation(fields: [blogId], references: [id], onDelete: Cascade)
+
+  @@id([blogId, categoryEn])
+  @@index([categoryEn])
+}
+
+// -------------------- orders --------------------
+
+model Order {
+  id         String @id @default(cuid())
+  customerId String
+  userId     String
+
+  customer Customer @relation(fields: [customerId], references: [id])
+  user     User     @relation(fields: [userId], references: [id], onDelete: Restrict) // added
+
+  status   OrderStatus @default(PENDING)
+  currency String      @default("CAD")
+
+  subtotal      Int
+  tax           Int
+  discount      Int    @default(0) // added (cents)
+  total         Int
+  paymentMethod String @default("COD")
+
+  contactName               String?
+  contactEmail              String?
+  contactPhone              String?
+  billingAddress            String?
+  notes                     String?
+  officialInvoiceUrl        String?   @db.Text
+  officialInvoiceStorageKey String?
+  officialInvoiceUploadedAt DateTime?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  items            OrderItem[]
+  promoRedemptions PromoRedemption[] // added
+
+  // was: cart Cart
+  cart Cart? @relation("OrderCart") // virtual side of 1–1, optional
+
+  // minimal shipping/billing placeholders (optional)
+  shipTo String?
+  billTo String?
+
+  @@index([userId])
+  @@index([customerId])
+}
+
+model OrderItem {
+  id      String @id @default(cuid())
+  orderId String
+  order   Order  @relation(fields: [orderId], references: [id])
+
+  productId String
+  product   Product @relation(fields: [productId], references: [item_number])
+
+  qty       Int
+  unitPrice Int // snapshot final price at order time (cents)
+
+  // denormalized helpfuls (optional)
+  sku     String
+  name_en String
+  name_fr String
+  name_zh String
+
+  @@index([orderId])
+  @@index([productId])
+}
+
+// -------------------- public / account requests --------------------
+
+model AccountRequest {
+  id String @id @default(cuid())
+
+  email   String
+  company String
+  message String?
+  name    String
+
+  status        RequestStatus @default(PENDING)
+  processedById String?
+  processedBy   User?         @relation("ProcessedBy", fields: [processedById], references: [id])
+  requestedById String?
+  requestedBy   User?         @relation("RequestedBy", fields: [requestedById], references: [id])
+
+  createdAt   DateTime  @default(now())
+  processedAt DateTime?
+}
+
+// -------------------- carts --------------------
+
+model Cart {
+  id String @id @default(cuid())
+
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Restrict)
+
+  customerId String
+  customer   Customer @relation(fields: [customerId], references: [id], onDelete: Restrict)
+
+  sessionId String
+
+  status   CartStatus @default(ACTIVE)
+  currency String     @default("CAD")
+
+  expiresAt   DateTime?
+  convertedAt DateTime?
+  abandonedAt DateTime?
+
+  // link to resulting order (once checked out)
+  orderId String? @unique
+  order   Order?  @relation("OrderCart", fields: [orderId], references: [id], onDelete: SetNull)
+
+  // promo code functionality
+  promoCode          String?
+  promoDiscountCents Int     @default(0)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  items CartItem[]
+
+  @@index([userId])
+  @@index([customerId])
+  @@index([sessionId])
+  @@index([status])
+  @@index([expiresAt])
+  // Compound index for optimizing active cart lookups (used in getActiveCartSummary)
+  @@index([userId, customerId, status])
+}
+
+model CartItem {
+  id     String @id @default(cuid())
+  cartId String
+  cart   Cart   @relation(fields: [cartId], references: [id])
+
+  item_number String
+  item        Product @relation(fields: [item_number], references: [item_number])
+
+  qty Int
+
+  // optional snapshots for ux (non-authoritative; orders will snapshot their own)
+  unitPriceSnapshotCents Int?
+  item_description_snap  String?
+  uom_snap               String?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([cartId, item_number])
+  @@index([item_number])
+  @@index([cartId])
+}
+
+// -------------------- inventory health snapshots --------------------
+
+model InventoryHealthSnapshot {
+  productId String  @id @db.VarChar(64)
+  product   Product @relation(fields: [productId], references: [item_number], onDelete: Cascade)
+
+  onHandQty           Int
+  avgDailySales       Float
+  avgDailySalesSource String
+  daysRemaining       Float?
+  stockoutAt          DateTime?
+
+  unitsSold30d Int
+  unitsSold60d Int
+  unitsSold90d Int
+  lastSoldAt   DateTime?
+
+  deadStockFlag Boolean
+  slowMoverFlag Boolean
+
+  topCustomers90dJson Json     @db.JsonB
+  generatedAt         DateTime
+}
+
+// -------------------- i18n content overrides --------------------
+
+enum I18nLocale {
+  en
+  fr
+  zh
+}
+
+model I18nOverride {
+  id        String     @id @default(cuid())
+  namespace String // "home" in v1
+  key       String // e.g. "hero_h1", "trust_years"
+  locale    I18nLocale
+  value     String     @db.Text
+
+  updatedByUserId String
+  updatedBy       User   @relation(fields: [updatedByUserId], references: [id], onDelete: Restrict)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([namespace, key, locale])
+  @@index([namespace, locale])
+}
+
+model HomeTrustChipConfig {
+  id      String @id @default("singleton")
+  enabled Json   @db.JsonB // { trust_years: bool, trust_area: bool, trust_certified: bool, service_languages: bool }
+
+  updatedByUserId String?
+  updatedBy       User?   @relation(fields: [updatedByUserId], references: [id], onDelete: SetNull)
+
+  updatedAt DateTime @updatedAt
+  createdAt DateTime @default(now())
+}
+
+model SiteAssetConfig {
+  id          String @id @default("site_asset_config")
+  logoVariant Int    @default(1)
+
+  updatedByUserId String?
+  updatedBy       User?   @relation(fields: [updatedByUserId], references: [id], onDelete: SetNull)
+
+  updatedAt DateTime @updatedAt
+}

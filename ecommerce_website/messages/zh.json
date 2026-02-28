@@ -1,0 +1,1329 @@
+{
+  "home": {
+    "title": "主页",
+    "hero_h1": "亚洲食品批发商 服务餐饮企业及食品商户",
+    "hero_alt": "食品批发仓库",
+    "hero_subhead": "批发主食、特色进口和稳定配送，服务忙碌的厨房。",
+    "trust_years": "家族经营 · 自1958年",
+    "trust_area": "大蒙特利尔配送",
+    "trust_certified": "HACCP 认证",
+    "service_languages": "提供英语、法语、普通话和粤语支持",
+    "cta_login": "登录 / 重复下单",
+    "cta_request_account": "申请批发账户",
+    "cta_browse_catalog": "浏览目录",
+    "how_title": "批发订购流程",
+    "how_request_title": "申请账户",
+    "how_request_desc": "提交您的企业信息，我们会进行审核。",
+    "how_approval_title": "审核通过",
+    "how_approval_desc": "我们核实企业资质并开通批发价格。",
+    "how_cutoff_title": "按截单时间下单",
+    "how_cutoff_desc": "在每日截单时间前下单，可安排下一次配送。",
+    "quick_actions_title": "快捷操作",
+    "quick_action_catalog": "浏览批发目录",
+    "quick_action_reorder": "历史订单重购",
+    "quick_action_specials": "每周特价 & 价格更新",
+    "quick_action_delivery": "配送时间 & 截单时间",
+    "blogs_title": "餐饮采购博客",
+    "blogs_subtitle": "为餐饮团队打造的采购与运营要点。",
+    "blogs_cta": "阅读博客",
+    "blogs_show_more": "查看更多博客",
+    "proof_title": "我们服务的本地伙伴",
+    "proof_subtitle": "这些厨房依赖我们保持常用食材的库存。",
+    "proof_card1_name": "金莲花餐饮",
+    "proof_card1_cuisine": "粤式点心厨房",
+    "proof_card1_area": "蒙特利尔市中心",
+    "proof_card1_outcome": "周末早午餐与宴席招牌品类持续备货。",
+    "proof_card2_name": "太平洋面工坊",
+    "proof_card2_cuisine": "包子与面条档口",
+    "proof_card2_area": "蒙特利尔高原",
+    "proof_card2_outcome": "晚市前及时补足酱料与蔬菜。",
+    "proof_card3_name": "花园城寿司坊",
+    "proof_card3_cuisine": "Omakase寿司柜台",
+    "proof_card3_area": "西岛区域",
+    "proof_card3_outcome": "冷链海鲜与寿司料随时就绪。",
+    "our_brands": "合作品牌",
+    "brands_show_more": "查看更多品牌",
+    "brands_show_less": "收起品牌",
+    "carousel_prev": "上一组品牌",
+    "carousel_next": "下一组品牌",
+    "categories_title": "按类别浏览",
+    "categories_shop_all": "选购所有分类",
+    "cat_frozen_dim_sum": "冷冻点心",
+    "cat_noodles_wrappers": "面条 & 面皮",
+    "cat_sauces_pastes": "酱料 & 酱",
+    "cat_meats_seafood": "肉类 & 海鲜",
+    "cat_dry_goods": "干货",
+    "why_title": "为何选择我们",
+    "why_inventory_title": "稳定库存",
+    "why_inventory_desc": "核心 SKU 常年有货 — 重购无忧。",
+    "why_pricing_title": "批发价格优惠",
+    "why_pricing_desc": "批量折扣与透明定价，专为注册批发客户。",
+    "why_tailored_title": "专为亚洲餐厅选品",
+    "why_tailored_desc": "专门针对中式、日式、韩式和越南料理厨房挑选的产品。",
+    "why_delivery_title": "本地配送准时可靠",
+    "why_delivery_desc": "固定路线、明确配送时段，服务覆盖大蒙特利尔地区。",
+    "why_support_title": "多语言支持",
+    "why_support_desc": "提供英语、法语，普通话和粤语订单协助。",
+    "wholesale_notice_title": "批发账户准入",
+    "wholesale_notice_desc1": "价格查看和结账仅对已批准的批发账户开放。新客户需完成账户申请并获批准后方可下单。",
+    "wholesale_notice_desc2": "我们服务于餐厅、餐饮服务商、食品杂货店和餐饮企业。零售消费者：请访问我们的合作零售网点。",
+    "wholesale_notice_brief": "获批账户可查看价格并在线下单。",
+    "logistics_title": "物流 & 服务区域",
+    "logistics_delivery_title": "配送信息",
+    "logistics_schedule_label": "配送安排",
+    "logistics_schedule_value": "视地区而定",
+    "logistics_cutoff_label": "订单截止",
+    "logistics_cutoff_value": "账户获批后确认",
+    "logistics_minimum_label": "起订量",
+    "logistics_minimum_value": "详情请咨询",
+    "logistics_area_title": "服务区域",
+    "logistics_area_desc": "我们配送至大蒙特利尔地区的餐饮企业；请联系我们确认可配送范围。",
+    "contact_title": "联系我们",
+    "contact_phone_label": "电话",
+    "contact_phone_value": "+1 (555) 010-0000",
+    "contact_messaging_label": "即时通讯",
+    "contact_messaging_value": "支持 WhatsApp & 微信 — 详询客服",
+    "contact_hours_label": "营业时间",
+    "contact_hours_value": "周一至周五 9:00 – 17:00（仓库自提：8:00 – 16:00）",
+    "contact_form_cta": "发送消息",
+    "contact_delivery_details": "联系获取配送信息",
+    "contact_urgent_line": "如遇紧急订单问题，请在营业时间致电。"
+  },
+  "brands": {
+    "title": "品牌"
+  },
+  "blogs": {
+    "title": "博客",
+    "subtitle": "我们的指南、采购笔记和运营建议。",
+    "empty": "暂无已发布的博客。",
+    "about_title": "关于嘉华",
+    "about_body": "自1958年蒙特利尔起家，嘉华贸易有限公司是一家亚洲食品批发商，专注于为餐饮业进口和配送——厨房常备、冷冻食品及外卖包装，覆盖大蒙特利尔地区。浏览我们的目录或联系团队以开启批发账户。"
+  },
+  "catalog": {
+    "title": "产品目录",
+    "page_title": "批发购物",
+    "search": {
+      "placeholder": "搜索商品…",
+      "aria_label": "搜索商品",
+      "submit": "搜索"
+    },
+    "search_products": "搜索商品",
+    "deals": "特惠",
+  "filters": {
+    "category": "类别",
+    "brand": "品牌",
+    "all_categories": "所有类别",
+    "all_brands": "所有品牌",
+    "apply_filters": "应用筛选",
+    "clear_filters": "清除筛选",
+    "apply": "应用",
+    "close": "关闭",
+    "clear_all": "全部清除",
+    "filter_and_sort": "筛选与排序",
+    "chip_category": "类别：{value}",
+    "chip_brand": "品牌：{value}"
+  },
+  "sort": {
+    "label": "排序",
+    "default": "推荐（有货优先）",
+    "az": "A – Z",
+    "za": "Z – A"
+  },
+    "empty_state": {
+      "title": "未找到与“{query}”相关的商品",
+      "title_generic": "未找到商品",
+      "suggestion_spelling": "检查拼写",
+      "suggestion_filters": "清除筛选条件",
+      "help_headline": "找不到想要的商品？",
+      "help_body": "如果您经常订购该商品，请告诉我们；我们会看看能否帮您采购，或推荐替代品。",
+      "help_cta": "申请该商品"
+    },
+    "request_product": {
+      "title": "申请商品",
+      "product_name_label": "商品名称",
+      "quantity_label": "数量 / 规格",
+      "quantity_placeholder": "例如：10 kg、24 × 500 g、2 箱",
+      "urgency_label": "紧急程度",
+      "urgency_exploring": "先了解一下",
+      "urgency_soon": "近期需要",
+      "urgency_recurring": "经常订购",
+      "notes_label": "备注",
+      "notes_placeholder": "可填写品牌、产地、包装等信息，方便我们处理",
+      "helper_line": "如方便请补充更多信息，有助于我们更快回复。",
+      "submit": "发送申请",
+      "cancel": "取消",
+      "success": "已发送给我们的团队。若有合适选项，我们会与您联系。",
+      "error": "出现问题，请稍后再试。"
+    },
+    "quick_view": {
+      "login_to_view_price": "登录后查看价格",
+      "price": "价格",
+      "details": "详情",
+      "package_size": "包装规格",
+      "selling_unit": "销售单位",
+      "stocking_unit": "库存单位",
+      "alt_unit": "备用单位",
+      "description": "描述",
+      "at_a_glance": "一览",
+      "detail_hint": "可在此展示品质、产地或食用建议。",
+      "in_stock": "有货",
+      "out_of_stock": "缺货",
+      "stock_unknown": "库存不定",
+      "add": "添加",
+      "adding": "正在添加…",
+      "add_success": "已加入购物车",
+      "add_error": "无法添加到购物车",
+      "login_to_add_to_cart": "登录后加入购物车",
+      "close": "关闭",
+      "back": "返回",
+      "save": "保存",
+      "saved": "已保存",
+      "login_to_save": "登录以保存此商品",
+      "save_error": "无法更新收藏。请再试一次。",
+      "invalid_quantity": "请输入有效数量",
+      "sale_badge": "特价",
+      "sale_price_badge": "特价",
+      "was_price": "原价"
+    }
+  },
+  "login": {
+    "login": "登录",
+    "account_request": "申请账户",
+    "register": "注册",
+    "login_subtitle": "登录以进行批发下单",
+    "login_helper": "已经有账户？",
+    "email": "邮箱",
+    "name": "姓名",
+    "note": "留言",
+    "company": "公司",
+    "password": "密码",
+    "confirm_password": "确认密码",
+    "cancel": "取消",
+    "blurb": "为餐饮业合作伙伴打造 —— 安全访问批发价，轻松重复下单",
+    "toast_success": "请求已提交！请查收邮件。",
+    "toast_error": "发生错误。",
+    "password_toggle": "切换密码可见性",
+    "forgot_password": "忘记密码？",
+    "forgot_password_title": "重置密码",
+    "forgot_password_description": "输入您的邮箱地址，我们将向您发送重置密码的链接。",
+    "forgot_password_email_required": "请输入您的邮箱地址。",
+    "forgot_password_success": "重置链接已发送！请查收邮件。",
+    "forgot_password_error": "发生错误，请重试。",
+    "send_reset_link": "发送重置链接"
+  },
+  "dashboard": {
+    "title": "仪表板"
+  },
+  "footer": {
+    "footer_desc": "© {year}",
+    "footer_established": "创立于1958年 · 蒙特利尔",
+    "footer_links": "网站地图",
+    "home": "首页",
+    "products": "产品",
+    "blogs": "博客",
+    "contact": "联系",
+    "our_story": "我们的故事",
+    "footer_contact": "联系我们",
+    "company_name": "嘉华贸易有限公司",
+    "address": "123 Example Street, Example City, ST 00000",
+    "email": "contact@example.com",
+    "phone": "+1 (555) 010-0000"
+  },
+  "topbar": {
+    "login": "登录",
+    "profile": "个人资料",
+    "language": "语言",
+    "cart": "购物车",
+    "search": {
+      "placeholder": "搜索产品"
+    },
+    "languages": {
+      "en": "English",
+      "fr": "Français",
+      "zh": "中文"
+    }
+  },
+  "cart": {
+    "title": "购物车",
+    "items": "商品",
+    "empty": "购物车为空。",
+    "qty": "数量",
+    "per_unit": "每件",
+    "error": "无法加载购物车。请重试。",
+    "invalid_quantity": "数量无效",
+    "fix_quantities": "请修正无效数量后再结账",
+    "promo": {
+      "label": "优惠码",
+      "placeholder": "输入代码",
+      "apply": "应用",
+      "applied": "已应用：{code}",
+      "invalid": "请输入优惠码以应用。",
+      "auto_removed": "优惠码已自动移除，因为它不再适用于您的购物车。"
+    },
+    "available_promos": {
+      "title": "{count, plural, =1 {# 个可用促销} other {# 个可用促销}}",
+      "save": "节省 {amount}",
+      "apply": "应用",
+      "fixed_price": "特价",
+      "min_not_met": "再加 {amount} 即可使用"
+    },
+    "summary": {
+      "title": "订单摘要",
+      "subtotal": "小计",
+      "tax": "税费",
+      "discount": "折扣",
+      "total": "预计总额",
+      "note": "价格折扣或价格调整可能导致变动。"
+    },
+    "checkout": "结账",
+    "login_required": "请以买家身份登录以查看购物车。",
+    "go_to_login": "前往登录"
+  },
+  "checkout": {
+    "title": "结账",
+    "error": "无法提交订单，请稍后再试。",
+    "loading": "正在加载结账…",
+    "missing_contact": "姓名和电话为必填项。",
+    "login_required": "请以买家身份登录后再结账。",
+    "login_required_note": "下单前需要登录。",
+    "go_to_login": "前往登录",
+    "empty": {
+      "title": "购物车为空",
+      "subtitle": "请先添加商品到购物车再结账。",
+      "back_to_cart": "返回购物车"
+    },
+    "contact": {
+      "title": "联系与账单",
+      "name": "姓名",
+      "email": "邮箱（可选）",
+      "phone": "电话",
+      "billing_address": "账单地址（可选）",
+      "notes": "备注（可选）",
+      "unknown": "未提供"
+    },
+    "place_order": "提交订单",
+    "cod_note": "货到付款。我们会确认送货时间和账单细节。",
+    "summary": {
+      "title": "订单汇总",
+      "qty_price": "{qty} × {price}",
+      "subtotal": "小计",
+      "discount": "折扣",
+      "tax": "税费",
+      "total": "预计总额",
+      "note": "价格折扣或价格调整可能导致变动。"
+    },
+    "availability": {
+      "itemUnavailable": "此商品当前无法购买。",
+      "itemLimited": "库存仅剩 {count} 件。",
+      "cartUnavailable": "一个或多个商品已无库存，请先更新购物车再继续。",
+      "cartLimited": "部分商品库存少于您选购的数量，请调整购物车。"
+    },
+    "confirmation": {
+      "title": "订单确认",
+      "card": {
+        "title": "已收到订单",
+        "next_step": "我们正在准备您的订单，稍后会确认送货时间和账单。",
+        "received_label": "已收到订单"
+      },
+      "loading": "正在加载订单…",
+      "error": "无法加载订单，请重试。",
+      "missing_order": "缺少订单编号。",
+      "back_to_cart": "返回购物车",
+      "contact": {
+        "title": "联系与账单",
+        "unknown": "未提供"
+      },
+      "summary": "汇总",
+      "qty_price": "{qty} × {price}",
+      "subtotal": "小计",
+      "discount": "折扣",
+      "tax": "税费",
+      "total": "合计",
+      "download_invoice": "下载发票",
+      "download_summary": "下载订单摘要"
+    }
+  },
+  "contact": {
+    "overline": "联系我们",
+    "title": "联系",
+    "header": "我们来处理您的订单吧",
+    "subtitle": "批发咨询、产品采购、账户设置或技术支持——给我们留言，我们会尽快回复。",
+    "form": {
+      "card": {
+        "title": "发送消息",
+        "subheader": "我们将在 1 个工作日内回复"
+      },
+      "labels": {
+        "fullName": "姓名",
+        "company": "公司",
+        "email": "邮箱",
+        "phone": "电话",
+        "subject": "主题",
+        "message": "消息"
+      },
+      "defaultSubject": "一般咨询",
+      "checkbox": "这是关于下单或查询订单的",
+      "captcha": "验证码验证（集成 hCaptcha 或 reCAPTCHA）",
+      "buttons": {
+        "send": "发送消息",
+        "sending": "正在发送…",
+        "clear": "清除"
+      }
+    },
+    "snackbar": {
+      "success": "消息已发送——我们会尽快回复您。",
+      "error": "提交失败"
+    },
+    "company": {
+      "cardTitle": "公司信息",
+      "email": "contact@example.com",
+      "phone": "+1 (555) 010-0000",
+      "address": "123 Example Street, Example City, ST 00000",
+      "hours": "周一至周五 9:00–17:00（仓库自提 8:00–16:00）"
+    },
+    "wechat": {
+      "title": "微信扫码添加我们",
+      "name": "微信",
+      "viewQR": "查看二维码"
+    },
+    "map": {
+      "title": "找到我们",
+      "subheader": "地图与装货区",
+      "note": "装卸码头入口在后巷；取货请按铃。现场配有托盘搬运车和叉车。"
+    },
+    "faq": {
+      "title": "快捷答复",
+      "subtitle": "送货时间窗、起订量与账期等——请查看常见问题。",
+      "cta": "查看常见问题"
+    },
+    "social": {
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "x": "X"
+    }
+  },
+  "promotions": {
+    "title": "促销活动",
+    "description": "当前促销和特别优惠",
+    "loading": "正在加载促销…",
+    "error": "加载促销失败",
+    "no_active": "暂无活动促销",
+    "no_active_desc": "请稍后查看新的优惠和特别促销！",
+    "browse_products": "浏览产品",
+    "hero": {
+      "title": "特别优惠和促销",
+      "subtitle": "通过我们的独家优惠节省更多",
+      "badge": "{count} 个活动促销"
+    },
+    "order_wide": {
+      "title": "全单促销",
+      "subtitle": "在结账时将这些代码应用到您的整个订单"
+    },
+    "product_specific": {
+      "title": "特定产品优惠",
+      "subtitle": "精选产品的特别折扣"
+    },
+    "promo_code": "促销码",
+    "off": "优惠",
+    "fixed_price": "固定价格",
+    "expires": "有效期至",
+    "min_order": "最低订单",
+    "max_discount": "最高折扣",
+    "first_order_only": "仅限首单",
+    "redemptions_remaining": "剩余 {remaining} / {total} 次使用",
+    "shop_now": "立即购买",
+    "restrictions": "限制条件",
+    "eligible_products": "符合条件的产品",
+    "footer_note": "所有促销活动均视供应情况和条款而定。除非另有说明，否则促销码不能合并使用。如对特定促销有疑问，请与我们联系。",
+    "sale_badge": "特价",
+    "promo_badge": "促销",
+    "sale_price_badge": "特价",
+    "sale_compact_badge": "特价",
+    "was_price": "原价"
+  },
+  "logout": {
+    "title": "退出"
+  },
+  "errors": {
+    "required": "必填",
+    "invalid_email": "邮箱无效",
+    "invalid_phone": "电话无效",
+    "invalid_credentials": "账户或密码错误",
+    "email_in_use": "邮箱已被使用",
+    "internal": "服务器内部错误",
+    "select_existing_customer": "请先选择已有客户",
+    "new_customer_name_required": "新客户名称为必填项",
+    "approve_failed": "批准失败",
+    "reject_failed": "拒绝失败",
+    "invalid_token": "无效的令牌",
+    "passwords_do_not_match": "两次密码不一致",
+    "unauthorized": "未授权",
+    "address_invalid": "地址格式无效",
+    "general": "发生未知错误",
+    "cart_not_found": "未找到购物车。",
+    "cart_empty": "购物车为空。",
+    "cart_expired": "购物车已失效，请重新添加商品。",
+    "not_found": "未找到。",
+    "promo": {
+      "invalid_code": "无效的优惠码。",
+      "inactive": "该优惠未激活。",
+      "not_started": "该优惠尚未开始。",
+      "expired": "该优惠已过期。",
+      "not_eligible": "您不符合此优惠资格。",
+      "minimum_not_met": "订单未达到此优惠的最低金额。",
+      "max_per_customer_reached": "您的账户已达到该优惠的使用上限。",
+      "max_redeemed": "该优惠已达到总使用上限。",
+      "first_order_only": "此优惠仅限首单。",
+      "no_matching_products": "购物车中没有符合此优惠的商品。",
+      "confirmation_required": "请输入促销码以确认删除。",
+      "fixed_price_requires_products": "固定价格促销必须指定具体商品。",
+      "fixed_price_missing": "固定价格促销需要为每个商品设置价格。"
+    }
+  },
+  "admin": {
+    "title": "仪表板",
+    "mobile_title": "管理员仪表板",
+    "sidebar": {
+      "title": "批发管理",
+      "search": "搜索…"
+    },
+    "nav": {
+      "dashboard": "仪表板",
+      "orders": "订单",
+      "carts": "购物车",
+      "invoices": "发票与付款",
+      "customers": "客户",
+      "products": "产品",
+      "inventory_health": "库存健康",
+      "files": "文件（上传）",
+      "account_requests": "账户申请",
+      "invite_admin": "邀请管理员",
+      "account": "账户",
+      "settings": "设置",
+      "promotions": "促销",
+      "blogs": "博客",
+      "content": "内容编辑器",
+      "analytics": "分析 / GA4（稍后）",
+      "badge_new": "新"
+    },
+    "placeholders": {
+      "coming_soon": "敬请期待"
+    },
+    "orders": {
+      "title": "订单",
+      "actions": {
+        "create": "创建订单",
+        "refresh": "刷新"
+      },
+      "stats": {
+        "open": "进行中的订单",
+        "shipping_today": "今日发货",
+        "awaiting_payment": "待付款",
+        "drafts": "草稿"
+      },
+      "table": {
+        "heading": "最近订单",
+        "order": "订单",
+        "customer": "客户",
+        "total": "金额",
+        "status": "状态",
+        "eta": "预计送达"
+      },
+      "status": {
+        "fulfilling": "备货中",
+        "packed": "已打包",
+        "invoiced": "已开票",
+        "delayed": "延迟",
+        "draft": "草稿"
+      }
+    },
+    "invoices": {
+      "title": "发票与付款",
+      "actions": {
+        "issue": "开具发票",
+        "refresh": "刷新"
+      },
+      "stats": {
+        "outstanding": "应收未结",
+        "overdue": "已逾期",
+        "paid_this_week": "本周已收",
+        "next_payout": "下一次结算"
+      },
+      "table": {
+        "heading": "最近发票",
+        "invoice": "发票",
+        "customer": "客户",
+        "amount": "金额",
+        "status": "状态",
+        "due": "到期"
+      },
+      "status": {
+        "due": "待付款",
+        "overdue": "已逾期",
+        "paid": "已支付",
+        "partial": "部分支付"
+      }
+    },
+    "customers": {
+      "title": "客户",
+      "actions": {
+        "add_customer": "新增客户"
+      },
+      "stats": {
+        "active": "活跃客户",
+        "new_this_month": "本月新增",
+        "credit_on_hold": "信用暂挂",
+        "avg_order": "平均订单"
+      },
+      "table": {
+        "heading": "主要账户",
+        "customer": "客户",
+        "last_order": "最后下单",
+        "spend_30d": "30天消费",
+        "status": "状态"
+      },
+      "status": {
+        "active": "活跃",
+        "on_hold": "暂挂",
+        "pending": "待审核"
+      }
+    },
+    "products": {
+      "title": "产品管理",
+      "subtitle": "查看、编辑、添加和删除目录中的产品",
+      "search_placeholder": "搜索产品…",
+      "add_product": "添加产品",
+      "edit_product": "编辑产品",
+      "delete_product": "删除产品",
+      "save_changes": "保存更改",
+      "create_product": "创建产品",
+      "cancel": "取消",
+      "confirm": "确认",
+      "loading": "加载产品中…",
+      "no_products": "未找到产品",
+      "showing": "显示第 {from} 到 {to} 条，共 {total} 个产品",
+      "previous": "上一页",
+      "next": "下一页",
+      "table": {
+        "item_number": "商品编号",
+        "description": "描述",
+        "category": "类别",
+        "brand": "品牌",
+        "price": "价格",
+        "inventory": "库存",
+        "actions": "操作"
+      },
+      "form": {
+        "basic_info": "基本信息",
+        "inventory_units": "库存和单位",
+        "pricing": "定价",
+        "descriptions": "描述",
+        "category": "类别",
+        "marketing_en": "营销（英语）",
+        "marketing_fr": "营销（法语）",
+        "marketing_zh": "营销（中文）",
+        "images": "图片",
+        "item_number": "商品编号",
+        "item_number_readonly": "商品编号（只读）",
+        "item_description": "商品描述",
+        "inventory_qty": "库存数量",
+        "stocking_unit": "库存单位",
+        "selling_unit": "销售单位",
+        "alt_selling_unit": "替代销售单位",
+        "selling_price": "销售价格",
+        "alt_selling_price": "替代销售价格",
+        "alt_factor": "替代因子",
+        "desc_en": "描述（英语）",
+        "desc_fr": "描述（法语）",
+        "desc_zh": "描述（中文）",
+        "category_num": "类别编号",
+        "category_en": "类别（英语）",
+        "category_fr": "类别（法语）",
+        "category_zh": "类别（中文）",
+        "main_en": "主要（英语）",
+        "detail_en": "详细（英语）",
+        "brand_en": "品牌（英语）",
+        "pkg_size_en": "包装尺寸（英语）",
+        "main_fr": "主要（法语）",
+        "detail_fr": "详细（法语）",
+        "brand_fr": "品牌（法语）",
+        "pkg_size_fr": "包装尺寸（法语）",
+        "main_zh": "主要（中文）",
+        "detail_zh": "详细（中文）",
+        "brand_zh": "品牌（中文）",
+        "pkg_size_zh": "包装尺寸（中文）",
+        "photo_file": "照片文件",
+        "thumb_url": "缩略图网址",
+        "required_fields": "所有标有 * 的字段均为必填项。",
+        "auto_managed": "createdAt 和 updatedAt 由系统自动管理。"
+      },
+      "dialog": {
+        "edit_title": "编辑产品",
+        "edit_description": "更新产品信息。createdAt 和 updatedAt 由系统自动管理。",
+        "add_title": "添加新产品",
+        "add_description": "创建新产品。所有标有 * 的字段均为必填项。",
+        "delete_title": "确认删除",
+        "delete_description": "您确定要删除产品 {itemNumber} 吗？此操作无法撤销。",
+        "password_title": "验证密码",
+        "password_description": "请输入您的密码以确认此操作。",
+        "password_label": "密码",
+        "processing": "处理中…"
+      },
+      "messages": {
+        "created": "产品创建成功",
+        "updated": "产品更新成功",
+        "deleted": "产品删除成功",
+        "fetch_error": "加载产品失败",
+        "create_error": "创建产品失败",
+        "update_error": "更新产品失败",
+        "delete_error": "删除产品失败",
+        "password_required": "密码为必填项",
+        "invalid_password": "密码无效"
+      }
+    },
+    "settings": {
+      "title": "设置",
+      "branding_title": "品牌样式",
+      "branding_desc": "用于 PDF 的 Logo、主色和联系信息",
+      "invoicing_title": "发票默认值",
+      "invoicing_desc": "账期、采购单要求、页脚备注",
+      "notifications_title": "通知",
+      "notifications_desc": "订单与低库存的邮件提醒",
+      "save": "保存更改",
+      "unsaved": "此页面为占位展示，尚未接入后端。"
+    },
+    "promotions": {
+      "title": "促销",
+      "subtitle": "创建、编辑或结束促销码。操作会写入数据库。",
+      "implemented": "已实现：创建新促销、编辑字段（类型/数值、时间窗口、限制条件）、结束促销（设为停用并立即结束）。",
+      "placeholder": "未实现：使用分析、批量导入、受众构建。",
+      "create_card": "创建促销",
+      "existing_card": "当前与历史促销",
+      "code": "促销码",
+      "type": "类型",
+      "type_percent": "折扣百分比",
+      "type_fixed": "固定减免",
+      "type_fixed_price": "固定价格",
+      "value": "数值",
+      "value_hint_percent": "当类型为百分比时填写 0-100",
+      "value_hint_fixed": "当类型为固定金额时填写减免的分值",
+      "value_hint_fixed_price": "固定价格时此项忽略，请在下方为每个产品设置价格",
+      "min_subtotal": "最低小计（分）",
+      "max_discount": "最高折扣（分）",
+      "starts_at": "开始时间",
+      "ends_at": "结束时间",
+      "first_order_only": "仅限新客户（首单）",
+      "max_redemptions": "总使用上限",
+      "max_per_customer": "每个客户上限（设置 1 表示一次性使用）",
+      "allowed_customer": "限定客户 ID",
+      "allowed_price_group": "限定价格组代码",
+      "product_ids": "产品 item_number（逗号或换行分隔）",
+      "product_ids_hint": "留空则为整单促销。固定价格请使用 item_number:价格（例如 12345:45.99）。",
+      "notes": "显示备注",
+      "notes_placeholder": "例如：特别节日促销 - 适用于所有饮料",
+      "notes_hint": "此内容将在促销页面上向客户显示",
+      "is_active": "启用",
+      "save": "保存",
+      "create": "创建",
+      "terminate": "立即结束",
+      "delete": "删除促销",
+      "delete_confirm_label": "输入促销码以确认删除",
+      "delete_confirm_hint": "这将删除 {code} 及其绑定的产品。",
+      "status_active": "启用",
+      "status_inactive": "未启用",
+      "note_inactive": "结束操作会立即停用并设置结束时间。",
+      "empty": "目前没有促销。"
+    },
+    "blogs": {
+      "title": "博客",
+      "subtitle": "为客户创建并管理指南与知识型文章。",
+      "list_title": "全部内容",
+      "create": "新建博客",
+      "edit": "编辑",
+      "save": "保存更改",
+      "save_draft": "保存草稿",
+      "publish": "发布",
+      "archive_toggle": "归档此博客",
+      "view_public": "查看公开页面",
+      "slug": "Slug",
+      "updated": "更新",
+      "published": "发布",
+      "empty": "暂无内容。",
+      "edit_title": "编辑博客",
+      "edit_subtitle": "更新内容、翻译与关联产品。",
+      "delete_title": "删除博客",
+      "delete": "删除博客",
+      "delete_confirm_label": "输入 slug 以确认删除",
+      "delete_confirm_hint": "这将永久删除 {slug} 及其所有数据。",
+      "status": {
+        "draft": "草稿",
+        "awaiting_publication": "等待发布",
+        "published": "已发布",
+        "archived": "已归档"
+      },
+      "seo_section": "SEO 与可发现性",
+      "meta_description_label": "Meta 描述 ({lang})",
+      "meta_description_hint": "建议 150-160 字符。显示在搜索结果中。",
+      "keywords_label": "关键词（逗号分隔）",
+      "keywords_hint": "例如：批发、餐厅供应、亚洲食材",
+      "required_fields_notice": "发布要求：所有语言的标题和正文内容必须填写",
+      "draft_saved": "草稿保存成功",
+      "published_success": "博客发布成功"
+    },
+    "home": {
+      "kpis": {
+        "orders_queue_title": "待处理订单",
+        "orders_queue_note": "{pending} 待处理 · {confirmed} 已确认",
+        "account_requests_title": "待审核账户申请",
+        "account_requests_note": "今日新增 {count}",
+        "active_promos_title": "进行中的促销",
+        "active_promos_note": "本周到期 {count}",
+        "sales_title": "过去 7 天销售额",
+        "sales_note": "订单总额，CAD"
+      },
+      "pipeline_title": "订单流程",
+      "pipeline_note": "按订单状态统计",
+      "pipeline": {
+        "pending_label": "待处理",
+        "pending_value": "12",
+        "confirmed_label": "已确认",
+        "confirmed_value": "12",
+        "fulfilled_label": "已完成",
+        "fulfilled_value": "38",
+        "canceled_label": "已取消",
+        "canceled_value": "3"
+      },
+      "catalog_title": "商品健康度",
+      "catalog_note": "库存与陈列信号",
+      "catalog": {
+        "low_stock_label": "低库存 SKU",
+        "low_stock_value": "18",
+        "missing_images_label": "缺少图片的商品",
+        "missing_images_value": "42",
+        "inventory_unknown_label": "未跟踪库存",
+        "inventory_unknown_value": "96",
+        "override_prices_label": "客户特价覆盖",
+        "override_prices_value": "14"
+      },
+      "content_title": "内容与陈列",
+      "content_note": "博客、促销与精选列表",
+      "content": {
+        "blogs_draft_label": "草稿博客",
+        "blogs_draft_value": "4",
+        "blogs_scheduled_label": "待发布",
+        "blogs_scheduled_value": "2",
+        "blogs_published_label": "已发布博客",
+        "blogs_published_value": "9",
+        "merch_lists_label": "启用的精选列表",
+        "merch_lists_value": "3"
+      },
+      "quick_links_title": "快捷入口",
+      "quick_links": {
+        "create_order": "创建订单",
+        "new_customer": "新增客户",
+        "add_product": "添加产品",
+        "upload_files": "上传照片/XLSX",
+        "review_requests": "审核申请",
+        "settings": "PDF 页眉/页脚"
+      },
+      "recent_activity_title": "最近动态",
+      "recent_activity_placeholder": "占位数据 — 连接实时动态日志。",
+      "recent_activity_labels": {
+        "payment": "付款",
+        "order": "订单",
+        "low_stock": "低库存",
+        "account": "账户"
+      },
+      "recent_activity": {
+        "payment": "Eastside Ramen 转账 1,240$ 已应用到发票 #1138",
+        "order": "Café Marée 新订单（6 件）",
+        "low_stock": "Gala 苹果 (18kg) 库存 8 件，已标记",
+        "account": "Tiger Noodle Inc. 请求访问"
+      }
+    },
+    "accountRequests": {
+      "title": "账户申请",
+      "success": "已批准并发送激活邮件",
+      "empty": "暂无待处理申请。",
+      "note_label": "备注：{note}",
+      "requested_at": "申请时间 {datetime}",
+      "create_new_customer": "创建新客户",
+      "existing_customer": "现有客户",
+      "new_customer_name": "新客户名称",
+      "kw_customer_id": "嘉华客户 ID",
+      "address": "地址",
+      "percent_discount": "折扣百分比",
+      "absolute_off_cents": "固定优惠（分）",
+      "credit_limit": "信用额度（分）",
+      "net_days": "账期天数",
+      "submit": "提交并发送邮件",
+      "approve": "批准",
+      "cancel": "取消",
+      "reject": "拒绝",
+      "unnamed_customer": "未命名客户",
+      "errors": {
+        "select_existing": "请先选择已有客户",
+        "new_customer_required": "新客户名称为必填项",
+        "approve_failed": "批准失败",
+        "reject_failed": "拒绝失败",
+        "not_found": "找不到该申请",
+        "already_processed": "申请已处理",
+        "user_exists": "该邮箱的用户已存在"
+      }
+    },
+    "files": {
+      "title": "文件上传",
+      "description": "上传 Excel 产品表格、客户资料和产品照片进行批量导入",
+      "excel_upload_title": "产品 Excel 表格",
+      "excel_upload_description": "上传 .xlsx 或 .xls 文件，其标题行需与导入列一致。",
+      "excel_upload_instructions_button": "显示格式说明",
+      "excel_upload_instructions_hide": "隐藏格式说明",
+      "download_previous_excel": "下载上一个 Excel 表格",
+      "excel_upload_instructions_details": "必填字段：item_number 和 item_description；可选字段包括 inventory_qty、stocking_unit、selling_unit、alt_selling_unit、selling_price、alt_selling_price、alt_factor、desc_en、desc_fr、desc_zh、category_num、category_en、category_fr、category_zh、main_en、detail_en、brand_en、pkg_size_en、main_fr、detail_fr、brand_fr、pkg_size_fr、main_zh、detail_zh、brand_zh、pkg_size_zh、photo_file 以及 tax_status（0 或 1）。数字请勿添加格式（小数以字符串形式），留空即保留原值。",
+      "customer_excel_upload_title": "客户资料上传",
+      "customer_excel_upload_description": "从 Excel（.xlsx 或 .xls）上传客户信息以创建或更新客户档案。",
+      "customer_excel_instructions_button": "显示接受的列",
+      "customer_excel_instructions_details": "必填：Customer Number。可选：Active?、Control Account、Terms Code、Customer Name 1、Customer Name 2、Street 1、City、State、Country、Zip/Postal Code、Telephone、Fax、Contact、Contact email、Salesperson、Report Group、Territory。Active? 接受：true/false、yes/no、y/n、t/f、1/0（不区分大小写）。",
+      "select_customer_excel": "选择客户 Excel",
+      "photos_upload_title": "产品照片",
+      "photos_upload_description": "上传单张照片、一个文件夹或包含产品图片的 ZIP（JPG/PNG）",
+      "photos_upload_hint": "文件名格式： [item_number].jpg 或 .png。格式不正确将被跳过。",
+      "thumbs_upload_warning": "thumbs 文件夹内的文件将被忽略，请上传原始产品图片。",
+      "select_excel": "选择 Excel 文件",
+      "select_photos": "选择照片",
+      "select_folder": "选择文件夹",
+      "select_zip": "选择 ZIP 文件",
+      "selected_files": "已选文件",
+      "excel_file": "产品 Excel",
+      "customer_excel_file": "客户 Excel",
+      "photo_file": "照片",
+      "zip_file": "ZIP 压缩包",
+      "upload_files": "上传文件",
+      "uploading": "上传中…",
+      "upload_progress_label": "上传进度：{percent}%",
+      "database_progress_label": "数据库处理进度：{percent}%",
+      "database_progress_error": "数据库处理失败",
+      "processing_files": "处理文件中…",
+      "no_files_selected": "未选择文件",
+      "upload_failed": "上传失败。请重试。",
+      "wechat_upload_title": "微信二维码",
+      "wechat_upload_description": "上传官方二维码，从 CDN 提供给联系页面。",
+      "wechat_upload_hint": "支持 PNG、JPG 或 WEBP，且小于 5 MB。",
+      "select_wechat_qr": "选择微信二维码",
+      "wechat_file": "微信二维码",
+      "wechat_saved_label": "微信二维码保存为 {name}",
+      "wechat_view_link": "在 CDN 上查看"
+    }
+  },
+  "client": {
+    "sidebar": {
+      "title": "客户门户",
+      "search": "搜索商品…",
+      "footer": "© {year} 嘉华"
+    },
+    "mobile_title": "客户仪表板",
+    "nav": {
+      "dashboard": "仪表板",
+      "shop": "商店",
+      "orders": "我的订单",
+      "invoices": "发票与付款",
+      "deliveries": "配送",
+      "lists": "收藏列表",
+      "files": "采购单",
+      "account": "账户",
+      "contact": "联系",
+      "saved": "收藏"
+    },
+    "placeholders": {
+      "coming_soon": "敬请期待"
+    },
+    "saved": {
+      "title": "收藏产品",
+      "empty": "您还没有收藏任何产品。",
+      "empty_subtitle": "请在目录中收藏想再次查看的商品。",
+      "add_all": "全部加入购物车",
+      "add_to_cart": "加入购物车",
+      "select_options": "选择选项",
+      "added": "已加入",
+      "add_error": "无法加入购物车。",
+      "remove": "移除",
+      "add_all_success": "所有收藏商品已加入购物车。",
+      "add_all_error": "无法将收藏商品加入购物车。",
+      "remove_error": "无法移除收藏商品。请重试。"
+    },
+    "header": {
+      "title": "欢迎回来",
+      "subtitle": "快速了解您的账户",
+      "start_order": "开始下单",
+      "view_balance": "查看余额"
+    },
+    "home": {
+      "cards": {
+        "balance_title": "账户余额",
+        "balance_value": "3,210 $",
+        "balance_due": "到期日 11 月 7 日",
+        "pay_now": "立即支付",
+        "view_invoices": "查看发票",
+        "next_delivery": "下一次配送",
+        "next_delivery_window": "周五 9–12 点",
+        "order_label": "订单 #A1034",
+        "items_label": "5 件",
+        "spend_title": "近 7 天支出"
+      },
+      "quick_actions_title": "快捷操作",
+      "quick_actions": {
+        "browse_catalog": "浏览目录",
+        "order_saved_list": "从收藏列表下单",
+        "track_orders": "跟踪订单",
+        "pay_invoice": "支付发票",
+        "upload_files": "上传采购单/照片",
+        "contact_support": "联系我们"
+      },
+      "recent_activity_title": "最近动态",
+      "recent_activity_labels": {
+        "delivered": "已送达",
+        "invoice": "发票",
+        "payment": "付款",
+        "list": "列表"
+      },
+      "recent_activity": {
+        "delivered": "订单 #A1028 已送达 • 8:43",
+        "invoice": "发票 #INV-1142 已开具 • $640.80",
+        "payment": "收到转账 • $1,200",
+        "list": "更新“早午餐常备”（12 项）"
+      },
+      "sections": {
+        "open_orders_title": "进行中的订单",
+        "open_orders_action": "查看所有订单",
+        "invoices_due_title": "待付款发票",
+        "invoices_due_action": "查看发票",
+        "reorder_title": "常购补货",
+        "reorder_action": "全部加入购物车"
+      },
+      "labels": {
+        "eta": "预计送达",
+        "items": "件",
+        "total": "合计",
+        "due": "到期",
+        "net_terms": "账期 {days} 天",
+        "last_ordered": "上次下单 {date}",
+        "typical": "常规 {quantity}",
+        "sku": "SKU",
+        "order": "订单 #{id}",
+        "invoice": "发票 #{id}"
+      },
+      "status": {
+        "picking": "配货中",
+        "confirmed": "已确认",
+        "out_for_delivery": "配送中",
+        "due_soon": "即将到期",
+        "overdue": "逾期"
+      },
+      "actions": {
+        "add_to_cart": "加入购物车"
+      }
+    },
+    "purchaseOrders": {
+      "title": "采购单",
+      "subtitle": "准备采购单草稿，发送给我们的团队。",
+      "item_number": "货号",
+      "description": "描述",
+      "unit_size": "单位规格",
+      "estimated_unit_price": "预计单价",
+      "quantity": "数量",
+      "row_price": "行金额",
+      "add_item": "添加商品",
+      "estimated_total": "预计总计",
+      "estimated_note": "价格折扣或价格调整可能导致变动。",
+      "actions": {
+        "add_checkout": "加入购物车并结账",
+        "replace_checkout": "替换购物车并结账",
+        "empty": "请先添加至少一个有效商品，再继续结账。",
+        "incomplete": "请确保每个行项都填写有效商品和数量后再进行结账。",
+        "error": "暂时无法处理采购订单，请稍后再试。"
+      }
+    }
+  },
+  "client_nav": {
+    "dashboard": "仪表板",
+    "shop": "商店",
+    "orders": "我的订单",
+    "saved": "收藏",
+    "files": "采购单",
+    "account": "账户",
+    "contact": "联系"
+  },
+  "activate": {
+    "title": "激活您的账户",
+    "subtitle": "设置密码完成激活。",
+    "password": "密码",
+    "confirm": "确认密码",
+    "submit": "激活",
+    "requirements_title": "密码要求",
+    "requirements": {
+      "length": "{min}-{max} 个字符",
+      "letter": "至少 1 个字母",
+      "number": "至少 1 个数字",
+      "ascii": "仅使用英文常用字符（字母、数字、符号）"
+    },
+    "errors": {
+      "invalid_or_expired": "令牌无效或已过期",
+      "password_required": "密码为必填项",
+      "password_requirements": "密码需为 8-32 个字符，包含字母和数字，并仅使用英文常用字符（字母、数字、符号）",
+      "password_mismatch": "两次密码不一致",
+      "link_expired": "链接已失效或已使用",
+      "invalid_token": "无效的令牌"
+    }
+  },
+  "reset_password": {
+    "title": "重置密码",
+    "subtitle": "为您的账户输入新密码。",
+    "password": "新密码",
+    "confirm": "确认密码",
+    "submit": "重置密码",
+    "submitting": "正在重置…",
+    "requirements_title": "密码要求",
+    "requirements": {
+      "length": "{min}-{max} 个字符",
+      "letter": "至少 1 个字母",
+      "number": "至少 1 个数字",
+      "ascii": "仅使用英文常用字符（字母、数字、符号）"
+    },
+    "toggle_password": "切换密码可见性",
+    "remember_password": "记得密码了？",
+    "back_to_login": "返回登录",
+    "invalid_link": "此重置链接无效或已过期。",
+    "errors": {
+      "invalid_or_expired": "无效或过期的重置链接",
+      "password_required": "密码为必填项",
+      "password_mismatch": "密码不匹配",
+      "link_expired": "重置链接已过期或已使用",
+      "invalid_token": "无效的重置令牌"
+    }
+  },
+  "account": {
+    "title": "账户设置",
+    "details_title": "账户详情",
+    "name_label": "姓名",
+    "email_label": "邮箱",
+    "customer_label": "客户",
+    "no_customer": "未分配客户",
+    "price_group_label": "价格组",
+    "credit_limit_label": "信用额度",
+    "net_terms_label": "账期",
+    "net_terms_value": "净 {days} 天",
+    "address_label": "地址",
+    "change_email_title": "更改邮箱",
+    "new_email_label": "新邮箱地址",
+    "confirm_password_label": "当前密码",
+    "confirm_password_helper": "输入您的密码以确认",
+    "change_email_button": "更新邮箱",
+    "change_password_title": "更改密码",
+    "current_password_label": "当前密码",
+    "new_password_label": "新密码",
+    "confirm_new_password_label": "确认新密码",
+    "change_password_button": "更新密码",
+    "password_requirements_title": "密码要求",
+    "password_requirements": {
+      "length": "{min}-{max} 个字符",
+      "letter": "至少 1 个字母",
+      "number": "至少 1 个数字",
+      "ascii": "仅使用英文常用字符（字母、数字、符号）"
+    },
+    "email_changed": "邮箱更新成功！",
+    "password_changed": "密码更新成功！",
+    "errors": {
+      "required": "此字段为必填项",
+      "unauthorized": "未授权访问",
+      "invalid_password": "密码无效",
+      "invalid_current_password": "当前密码不正确",
+      "email_in_use": "此邮箱已被使用",
+      "password_requirements": "密码需为 8-32 个字符，包含字母和数字，并仅使用英文常用字符（字母、数字、符号）",
+      "password_mismatch": "密码不匹配"
+    }
+  },
+  "our_story": {
+    "title": "我们的故事",
+    "p1": "我们是一家位于蒙特利尔的家族经营中式食品批发商，自1958年以来一直为当地餐厅提供服务。",
+    "p2": "公司由我们的祖父创立，当时他开始为中式餐厅供应食材，那时食材采购困难，关系比规模更重要。除了商业本身，他还是蒙特利尔华侨社区的活跃成员，与餐厅业主、家庭和当地组织密切合作。",
+    "p3": "几十年过去了，公司始终保持家族经营，在适应行业变化的同时，坚持同一个重点：一致性、可靠性，以及与我们服务的餐厅建立长期关系。",
+    "p4": "今天，我们继续为该地区的中国和亚洲餐厅供应食材，为老字号厨房和新经营者提供可靠的批发渠道和直接服务。",
+    "p5": "我们的方法始终简单：把基础做好，沟通清晰，随着时间的推移赢得信任。"
+  },
+  "common": {
+    "loading": "加载中…",
+    "client_area": "客户区域",
+    "my_account": "我的账户",
+    "search": "搜索",
+    "orders": "订单",
+    "invoices": "发票",
+    "purchase_orders": "采购订单",
+    "cart": "购物车",
+    "saved": "已保存项目",
+    "account_details": "账户详情",
+    "account": "账户"
+  },
+  "orders": {
+    "title": "我的订单",
+    "page_title": "订单",
+    "tabs": {
+      "all": "所有订单",
+      "all_short": "全部",
+      "pending": "待处理",
+      "pending_short": "待处理",
+      "confirmed": "已确认",
+      "confirmed_short": "已确认",
+      "fulfilled": "已送达",
+      "fulfilled_short": "已送达",
+      "canceled": "已取消",
+      "canceled_short": "已取消"
+    },
+    "mobile": {
+      "details": "详情"
+    },
+    "table": {
+      "order_id": "订单号",
+      "date": "日期",
+      "status": "状态",
+      "total": "总计",
+      "items": "项目",
+      "actions": "操作"
+    },
+    "actions": {
+      "reorder": "再次下单"
+    },
+    "item_count": "{count} 项",
+    "details": {
+      "title": "订单详情",
+      "contact": "联系人",
+      "notes": "备注",
+      "items": "项目",
+      "product": "产品",
+      "sku": "SKU",
+      "qty": "数量",
+      "unit_price": "单价",
+      "total": "总计",
+      "subtotal": "小计",
+      "discount": "折扣",
+      "tax": "税",
+      "total_amount": "总计"
+    },
+    "empty": {
+      "title": "未找到订单",
+      "subtitle": "您还没有下过订单。",
+      "subtitle_filter": "未找到{status}订单。",
+      "action": "浏览目录"
+    },
+    "guest_empty": {
+      "title": "订单",
+      "subtitle": "登录以查看历史订单并再次下单。",
+      "login": "登录",
+      "request_account": "申请账户"
+    },
+    "status": {
+      "PENDING": "待处理",
+      "CONFIRMED": "已确认",
+      "FULFILLED": "已送达",
+      "CANCELED": "已取消"
+    },
+    "loading": "正在加载订单…",
+    "error": "加载订单失败"
+  },
+  "invoices": {
+    "title": "发票与付款",
+    "tabs": {
+      "all": "所有发票",
+      "unpaid": "未付",
+      "overdue": "逾期",
+      "paid": "已付"
+    },
+    "summary": {
+      "total_balance": "总余额",
+      "overdue_balance": "逾期余额",
+      "unpaid_count": "未付发票",
+      "overdue_count": "逾期发票"
+    },
+    "table": {
+      "invoice_number": "发票号",
+      "invoice_date": "发票日期",
+      "due_date": "到期日",
+      "status": "状态",
+      "total": "总计",
+      "amount_due": "应付金额",
+      "actions": "操作"
+    },
+    "details": {
+      "title": "发票详情",
+      "invoice_date": "发票日期",
+      "due_date": "到期日",
+      "contact": "联系人",
+      "billing_address": "账单地址",
+      "line_items": "项目",
+      "product": "产品",
+      "sku": "SKU",
+      "qty": "数量",
+      "unit_price": "单价",
+      "total": "总计",
+      "subtotal": "小计",
+      "discount": "折扣",
+      "tax": "税",
+      "total_amount": "总计",
+      "amount_paid": "已付金额",
+      "amount_due": "应付金额"
+    },
+    "actions": {
+      "view": "查看",
+      "close": "关闭",
+      "download_pdf": "下载PDF"
+    },
+    "status": {
+      "PAID": "已付",
+      "UNPAID": "未付",
+      "OVERDUE": "逾期"
+    },
+    "payment_method": "付款方式",
+    "empty": {
+      "title": "未找到发票",
+      "subtitle": "您还没有任何发票。",
+      "subtitle_filter": "未找到{status}发票。"
+    },
+    "loading": "正在加载发票…",
+    "error": "加载发票失败"
+  },
+  "mobile_nav": {
+    "home": "首页",
+    "catalog": "商城",
+    "list": "收藏",
+    "orders": "订单",
+    "account": "账户"
+  },
+  "account_hub": {
+    "title_guest": "账户",
+    "title_logged_in": "账户",
+    "welcome_back": "欢迎回来，{name}",
+    "login": "登录",
+    "login_desc": "访问您的账户和订单",
+    "request_account": "申请账户",
+    "request_account_desc": "申请批发访问权限",
+    "section_account": "账户",
+    "purchase_orders": "我的订单",
+    "purchase_orders_upload": "采购订单",
+    "account_details": "账户详情",
+    "logout": "退出登录",
+    "section_content": "内容",
+    "deals": "优惠",
+    "blogs": "博客",
+    "section_utilities": "工具",
+    "language": "语言",
+    "support": "支持",
+    "our_story": "我们的故事"
+  },
+  "saved_list": {
+    "guest_empty": {
+      "title": "收藏产品",
+      "subtitle": "登录以查看和管理您的收藏产品。开始创建您喜欢的商品列表。",
+      "login": "登录",
+      "request_account": "申请账户"
+    }
+  }
+}

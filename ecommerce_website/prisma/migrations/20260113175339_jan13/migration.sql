@@ -1,0 +1,3 @@
+-- AlterTable
+ALTER TABLE "Insight" ALTER COLUMN "titleEn" DROP NOT NULL,
+ALTER COLUMN "bodyEnHtml" DROP NOT NULL;
